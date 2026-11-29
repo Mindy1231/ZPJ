@@ -379,7 +379,7 @@
 .about-section{padding:78px 0 84px;background:#e7eeeb}
 .about-inner{max-width:1440px}
 .about-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}
-.about-heading h2{font-size:30px;letter-spacing:-.04em;margin:14px 0 0;color:var(--navy)}
+.about-heading h2{font-size:34px;letter-spacing:-.04em;margin:14px 0 0;color:var(--navy)}
 .about-heading>p{margin:0 0 3px;color:#718087;font-size:12px;line-height:1.9}
 .about-explorer{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.8fr);gap:18px;align-items:stretch}
 .about-tabs{display:flex;flex-direction:column;gap:10px}
