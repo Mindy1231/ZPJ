@@ -151,3 +151,16 @@
  .hero-art-person .hero-monogram{width:82%;height:88%;right:0;top:5%}
  .hero-art-person .hero-avatar{height:90%;left:3%;max-width:49%}
 }
+
+/* Hand-drawn welcome accents from the approved homepage artwork */
+.hero-copy .eyebrow{position:relative}
+.hero-hand-lines{display:inline-block;width:38px;height:34px;margin-left:13px;vertical-align:middle;overflow:visible}
+.hero-hand-lines path{fill:none;stroke:#9aa88e;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.hero-copy h1{position:relative;width:max-content;max-width:100%}
+.hero-smile{display:inline-block;width:43px;height:34px;margin-left:14px;vertical-align:middle;overflow:visible}
+.hero-smile .smile-eyes{fill:none;stroke:#9aa88e;stroke-width:3.5;stroke-linecap:round}
+.hero-smile .smile-mouth{fill:none;stroke:#9aa88e;stroke-width:3.5;stroke-linecap:round}
+@media(max-width:650px){
+ .hero-hand-lines{width:32px;height:29px;margin-left:8px}
+ .hero-smile{width:36px;height:29px;margin-left:7px}
+}
