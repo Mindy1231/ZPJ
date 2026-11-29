@@ -394,6 +394,8 @@
 .about-tab-arrow{margin-left:auto;font-size:18px;color:#83a6a8;transition:transform .2s}
 .about-tab.is-active .about-tab-arrow{color:#b9d5d3;transform:translate(2px,-2px)}
 .about-panels{min-width:0}
+.about-character{display:flex;justify-content:flex-end;align-items:flex-end;margin-top:-8px;pointer-events:none}
+.about-character img{display:block;width:118px;height:auto;max-height:190px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 8px 12px rgba(35,55,65,.08))}
 .about-panel{height:100%;min-height:300px;padding:27px 30px 25px;background:rgba(255,255,255,.66);border:1px solid #dce4e0;border-radius:5px;animation:aboutFade .24s ease}
 .about-panel[hidden]{display:none}
 @keyframes aboutFade{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
@@ -434,6 +436,8 @@
  .about-heading h2{font-size:28px}
  .about-heading>p{font-size:11px}
  .about-explorer{grid-template-columns:1fr;gap:12px}
+ .about-character{margin-top:-2px}
+ .about-character img{width:92px;max-height:145px}
  .about-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .about-tab{min-height:78px;padding:13px 11px;gap:9px}
  .about-tab-copy strong{font-size:14px}
