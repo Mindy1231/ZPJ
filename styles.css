@@ -164,3 +164,114 @@
  .hero-hand-lines{width:32px;height:29px;margin-left:8px}
  .hero-smile{width:36px;height:29px;margin-left:7px}
 }
+
+/* Use the final approved character + monogram artwork as one undistorted composition */
+.hero-art-person{position:relative;display:flex;align-items:center;justify-content:center;overflow:visible;isolation:isolate}
+.hero-art-person .hero-art-image{display:block;position:relative;z-index:2;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center center;filter:none;transform:none}
+@media(max-width:950px){
+ .hero-art-person{height:440px;max-width:100%;width:100%}
+ .hero-art-person .hero-art-image{width:100%;height:100%;object-fit:contain}
+}
+@media(max-width:650px){
+ .hero-art-person{height:min(92vw,430px);width:100%;margin-top:18px}
+ .hero-art-person .hero-art-image{width:100%;height:100%;object-fit:contain;object-position:center}
+}
+
+/* Homepage hero refinement: align copy to section grid and soften/enlarge artwork */
+@media(min-width:951px){
+  .hero{padding-left:8vw;padding-right:8vw;gap:2.2vw}
+  .hero-copy{max-width:610px}
+  .hero-art-person{width:100%;max-width:700px;height:570px;transform:scale(1.06);transform-origin:center right}
+  .hero-art-person .hero-art-image{
+    width:100%;height:100%;object-fit:contain;object-position:center;
+    -webkit-mask-image:radial-gradient(ellipse 77% 75% at 53% 49%,#000 61%,rgba(0,0,0,.94) 72%,rgba(0,0,0,.55) 84%,transparent 100%);
+    mask-image:radial-gradient(ellipse 77% 75% at 53% 49%,#000 61%,rgba(0,0,0,.94) 72%,rgba(0,0,0,.55) 84%,transparent 100%);
+  }
+}
+@media(min-width:651px) and (max-width:950px){
+  .hero{padding-left:7vw;padding-right:7vw;gap:2vw}
+  .hero-art-person{height:470px;transform:scale(1.04);transform-origin:center}
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:radial-gradient(ellipse 78% 76% at 53% 49%,#000 64%,rgba(0,0,0,.9) 78%,transparent 100%);
+    mask-image:radial-gradient(ellipse 78% 76% at 53% 49%,#000 64%,rgba(0,0,0,.9) 78%,transparent 100%);
+  }
+}
+@media(max-width:650px){
+  .hero{padding-left:8vw;padding-right:8vw}
+  .hero-art-person{transform:scale(1.035);transform-origin:center}
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:radial-gradient(ellipse 82% 78% at 53% 49%,#000 68%,rgba(0,0,0,.88) 82%,transparent 100%);
+    mask-image:radial-gradient(ellipse 82% 78% at 53% 49%,#000 68%,rgba(0,0,0,.88) 82%,transparent 100%);
+  }
+}
+
+/* Follow-up: enlarge the right artwork and blend its right edge into the page */
+@media(min-width:951px){
+  .hero-art-person{
+    width:100%;max-width:740px;height:600px;
+    transform:scale(1.14);transform-origin:center right;
+  }
+  .hero-art-person .hero-art-image{
+    width:100%;height:100%;object-fit:contain;object-position:center;
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.38) 5%,#000 15%,#000 64%,rgba(0,0,0,.92) 76%,rgba(0,0,0,.58) 88%,rgba(0,0,0,.18) 97%,transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.38) 5%,#000 15%,#000 64%,rgba(0,0,0,.92) 76%,rgba(0,0,0,.58) 88%,rgba(0,0,0,.18) 97%,transparent 100%);
+  }
+}
+@media(min-width:651px) and (max-width:950px){
+  .hero-art-person{height:500px;transform:scale(1.09);transform-origin:center}
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 6%,#000 17%,#000 68%,rgba(0,0,0,.8) 86%,transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 6%,#000 17%,#000 68%,rgba(0,0,0,.8) 86%,transparent 100%);
+  }
+}
+@media(max-width:650px){
+  .hero-art-person{transform:scale(1.07);transform-origin:center}
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 5%,#000 16%,#000 72%,rgba(0,0,0,.72) 90%,transparent 100%);
+    mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 5%,#000 16%,#000 72%,rgba(0,0,0,.72) 90%,transparent 100%);
+  }
+}
+
+/* Fine blend for the approved hero artwork: keep the character and M crisp,
+   restore the small caption, and dissolve the image edges into the page. */
+@media (min-width:651px){
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:linear-gradient(to right,
+      #000 0%,#000 62%,
+      rgba(0,0,0,.96) 70%,
+      rgba(0,0,0,.78) 79%,
+      rgba(0,0,0,.48) 88%,
+      rgba(0,0,0,.18) 96%,
+      transparent 100%);
+    mask-image:linear-gradient(to right,
+      #000 0%,#000 62%,
+      rgba(0,0,0,.96) 70%,
+      rgba(0,0,0,.78) 79%,
+      rgba(0,0,0,.48) 88%,
+      rgba(0,0,0,.18) 96%,
+      transparent 100%);
+  }
+  .hero-art-person::before{
+    content:"";position:absolute;z-index:3;inset:0;pointer-events:none;
+    background:
+      radial-gradient(ellipse 13% 8% at 0% 69%,#f6f5f0 0%,rgba(246,245,240,.88) 35%,rgba(246,245,240,0) 100%),
+      radial-gradient(ellipse 15% 9% at 1% 91%,#f6f5f0 0%,rgba(246,245,240,.72) 38%,rgba(246,245,240,0) 100%);
+  }
+  .hero-art-person .hero-art-caption{
+    position:absolute;z-index:4;left:1.5%;top:66.5%;
+    color:#84969a;font-family:Manrope,sans-serif;font-size:10px;
+    line-height:1.55;font-weight:600;letter-spacing:.08em;
+    text-transform:uppercase;white-space:nowrap;pointer-events:none;
+  }
+}
+@media(max-width:650px){
+  .hero-art-person .hero-art-image{
+    -webkit-mask-image:linear-gradient(to right,#000 0%,#000 68%,rgba(0,0,0,.78) 84%,rgba(0,0,0,.3) 96%,transparent 100%);
+    mask-image:linear-gradient(to right,#000 0%,#000 68%,rgba(0,0,0,.78) 84%,rgba(0,0,0,.3) 96%,transparent 100%);
+  }
+  .hero-art-person::before{
+    content:"";position:absolute;z-index:3;inset:0;pointer-events:none;
+    background:radial-gradient(ellipse 14% 9% at 0% 90%,#f6f5f0 0%,rgba(246,245,240,.7) 38%,rgba(246,245,240,0) 100%);
+  }
+  .hero-art-person .hero-art-caption{display:none}
+}
