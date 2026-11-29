@@ -275,3 +275,39 @@
   }
   .hero-art-person .hero-art-caption{display:none}
 }
+
+
+/* Hero art: crop the uploaded M.png in the browser without distorting it. */
+.hero-art-person{
+  overflow:hidden;
+  isolation:isolate;
+}
+.hero-art-person .hero-art-image{
+  position:absolute;
+  z-index:2;
+  top:-16.5%;
+  right:0;
+  width:175%;
+  height:auto;
+  max-width:none;
+  max-height:none;
+  object-fit:unset;
+  object-position:initial;
+  transform:none;
+  filter:none;
+  -webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0%,#000 8%,#000 94%,rgba(0,0,0,.72) 98%,transparent 100%);
+  mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0%,#000 8%,#000 94%,rgba(0,0,0,.72) 98%,transparent 100%);
+}
+.hero-art-person .hero-art-caption{display:none !important}
+@media(max-width:950px){
+  .hero-art-person{overflow:hidden}
+  .hero-art-person .hero-art-image{
+    top:-16.5%;
+    right:0;
+    width:175%;
+    height:auto;
+    object-fit:unset;
+    -webkit-mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0%,#000 8%,#000 94%,rgba(0,0,0,.72) 98%,transparent 100%);
+    mask-image:linear-gradient(to right,rgba(0,0,0,.35) 0%,#000 8%,#000 94%,rgba(0,0,0,.72) 98%,transparent 100%);
+  }
+}
