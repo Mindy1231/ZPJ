@@ -431,7 +431,7 @@
 @media(max-width:650px){
  .about-section{padding:58px 0 62px}
  .about-heading{align-items:flex-start;gap:15px;flex-direction:column;margin-bottom:22px}
- .about-heading h2{font-size:34px}
+ .about-heading h2{font-size:28px}
  .about-heading>p{font-size:11px}
  .about-explorer{grid-template-columns:1fr;gap:12px}
  .about-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
