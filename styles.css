@@ -320,9 +320,14 @@
 
 
 /* Slightly enlarge the approved hero artwork while keeping its proportions. */
+/* Desktop: enlarge the image box itself so the difference is clearly visible. */
 @media(min-width:951px){
   .hero-art-person .hero-art-image{
-    transform:scale(1.12);
+    width:120%;
+    height:120%;
+    max-width:none;
+    max-height:none;
+    transform:none;
     transform-origin:center center;
   }
 }
