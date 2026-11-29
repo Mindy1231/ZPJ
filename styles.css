@@ -35,3 +35,11 @@
 .hero-art-person .art-index{z-index:5}
 @media(max-width:950px){.hero{grid-template-columns:1fr 1fr}.hero-avatar{left:0;height:88%}}
 @media(max-width:650px){.hero{grid-template-columns:1fr;padding:46px 6vw 10px}.hero-copy h1{font-size:46px}.hero-lead{font-size:13px}.hero-skills{font-size:11px;gap:8px}.about-link{margin-top:36px}.hero-art-person{height:360px;margin-top:24px}.hero-art-person .hero-monogram{width:290px}.hero-avatar{height:98%;max-width:62%;left:5%}.hero-art-person .orbit-one{width:300px;height:230px}.hero-art-person .orbit-two{width:250px;height:330px}}
+
+/* Replace circular monogram with the approved architectural M treatment */
+.hero-art-person .hero-monogram{width:100%;height:100%;aspect-ratio:auto;border:0;border-radius:0;background:transparent;box-shadow:none;display:flex;align-items:center;justify-content:flex-end;padding-right:2%;overflow:visible}
+.hero-art-person .hero-monogram:before,.hero-art-person .hero-monogram:after{display:none}
+.hero-art-person .hero-monogram span{font-family:Manrope,sans-serif;font-size:clamp(300px,37vw,520px);line-height:.9;font-weight:800;letter-spacing:-.13em;color:#c4d9d7;text-shadow:10px 18px 0 rgba(63,120,136,.12),0 24px 45px rgba(23,42,58,.10);transform:skewX(-5deg) rotate(-2deg);padding-right:.08em}
+.hero-art-person .hero-avatar{left:0;bottom:0;height:94%;max-width:57%}
+@media(max-width:950px){.hero-art-person .hero-monogram span{font-size:clamp(250px,34vw,390px)}}
+@media(max-width:650px){.hero-art-person .hero-monogram{justify-content:center;padding:0}.hero-art-person .hero-monogram span{font-size:300px}.hero-art-person .hero-avatar{left:4%;height:98%;max-width:60%}}
