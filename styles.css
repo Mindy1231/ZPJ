@@ -275,3 +275,13 @@
   }
   .hero-art-person .hero-art-caption{display:none}
 }
+
+/* Use the cropped source artwork at native proportions; keep its typography crisp. */
+.hero-art-person .hero-art-image{
+  -webkit-mask-image:none !important;
+  mask-image:none !important;
+  filter:none !important;
+  object-fit:contain;
+}
+.hero-art-person::before{display:none !important}
+.hero-art-person .hero-art-caption{display:none !important}
