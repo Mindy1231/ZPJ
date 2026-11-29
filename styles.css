@@ -412,16 +412,16 @@
 .journey-item h4{font-size:13px;line-height:1.5;color:var(--navy);margin:0 0 7px}
 .journey-item p{font-size:10px;line-height:1.85;color:#758187;margin:0}
 .life-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.life-card{position:relative;min-height:150px;padding:17px 14px 15px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #e0e7e3;border-radius:4px;overflow:hidden;background:#f4f6f2}
-.life-card:after{content:"";position:absolute;width:110px;height:110px;border:1px solid rgba(83,128,132,.15);border-radius:50%;right:-42px;top:-45px}
+.life-card{position:relative;min-height:190px;padding:0;display:flex;flex-direction:column;justify-content:flex-start;border:1px solid #e0e7e3;border-radius:4px;overflow:hidden;background:#f4f6f2}
+.life-card:after{display:none}
 .life-photo{background:linear-gradient(145deg,#e6eeea,#f7f6f0)}
 .life-tennis{background:linear-gradient(145deg,#edf0df,#f7f6f0)}
 .life-travel{background:linear-gradient(145deg,#e5edef,#f7f6f0)}
 .life-film{background:linear-gradient(145deg,#e9e9e4,#f7f6f0)}
-.life-symbol{font-family:Manrope,sans-serif;font-size:25px;line-height:1;color:#6d999d}
+.life-image{height:104px;overflow:hidden;background:#e8eeea}.life-image img{width:100%;height:100%;display:block;object-fit:cover}.life-image-photo{background:linear-gradient(135deg,#dce8e4,#a9c0b8)}.life-image-tennis{background:linear-gradient(135deg,#e4e9d5,#a9b887)}.life-copy{padding:12px 13px 14px}
 .life-card h4{font-size:15px;color:var(--navy);margin:0 0 6px}
 .life-card p{font-size:10px;line-height:1.75;color:#718087;margin:0}
-.life-card-no{position:absolute;right:12px;bottom:12px;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.12em;color:#9ba9a7}
+.life-card-no{display:none}
 .life-note{font-size:10px;line-height:1.8;color:#82908f;margin:13px 0 0}
 @media(max-width:950px){
  .about-explorer{grid-template-columns:minmax(185px,.65fr) minmax(0,1.6fr);gap:12px}
@@ -458,6 +458,6 @@
  .journey-item h4{font-size:13px}
  .journey-item p{font-size:10px}
  .life-grid{gap:8px}
- .life-card{min-height:145px;padding:14px 11px}
+ .life-card{min-height:160px;padding:0}.life-image{height:88px}.life-copy{padding:10px 9px 12px}
  .life-card p{font-size:9px}
 }
