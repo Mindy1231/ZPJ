@@ -317,3 +317,24 @@
     object-position:center;
   }
 }
+
+
+/* Slightly enlarge the approved hero artwork while keeping its proportions. */
+@media(min-width:951px){
+  .hero-art-person .hero-art-image{
+    transform:scale(1.12);
+    transform-origin:center center;
+  }
+}
+@media(min-width:651px) and (max-width:950px){
+  .hero-art-person .hero-art-image{
+    transform:scale(1.07);
+    transform-origin:center center;
+  }
+}
+@media(max-width:650px){
+  .hero-art-person .hero-art-image{
+    transform:scale(1.04);
+    transform-origin:center center;
+  }
+}
