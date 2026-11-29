@@ -164,3 +164,15 @@
  .hero-hand-lines{width:32px;height:29px;margin-left:8px}
  .hero-smile{width:36px;height:29px;margin-left:7px}
 }
+
+/* Use the final approved character + monogram artwork as one undistorted composition */
+.hero-art-person{position:relative;display:flex;align-items:center;justify-content:center;overflow:visible;isolation:isolate}
+.hero-art-person .hero-art-image{display:block;position:relative;z-index:2;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;object-position:center center;filter:none;transform:none}
+@media(max-width:950px){
+ .hero-art-person{height:440px;max-width:100%;width:100%}
+ .hero-art-person .hero-art-image{width:100%;height:100%;object-fit:contain}
+}
+@media(max-width:650px){
+ .hero-art-person{height:min(92vw,430px);width:100%;margin-top:18px}
+ .hero-art-person .hero-art-image{width:100%;height:100%;object-fit:contain;object-position:center}
+}
