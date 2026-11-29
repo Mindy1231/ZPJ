@@ -343,3 +343,11 @@
     transform-origin:center center;
   }
 }
+
+
+/* Keep the small artwork caption fully clear; the earlier blend overlay crossed its text. */
+@media (min-width:651px){
+  .hero-art-person::before{
+    background:none !important;
+  }
+}
