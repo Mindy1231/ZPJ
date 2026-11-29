@@ -373,3 +373,84 @@
 .about-section{
   background:#e7eeeb;
 }
+
+
+/* About Me: two-tab personal introduction, aligned with the existing portfolio system. */
+.about-section{padding:78px 0 84px;background:#e7eeeb}
+.about-inner{max-width:1440px}
+.about-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}
+.about-heading h2{font-size:clamp(32px,3.8vw,46px);letter-spacing:-.045em;margin:13px 0 0;color:var(--navy)}
+.about-heading>p{margin:0 0 3px;color:#718087;font-size:12px;line-height:1.9}
+.about-explorer{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.8fr);gap:18px;align-items:stretch}
+.about-tabs{display:flex;flex-direction:column;gap:10px}
+.about-tab{width:100%;min-height:106px;padding:20px 19px;display:flex;align-items:center;gap:15px;text-align:left;background:rgba(255,255,255,.54);border:1px solid #d9e2de;border-radius:5px;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.about-tab:hover{border-color:#91b4b4;transform:translateX(3px)}
+.about-tab.is-active{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 12px 24px rgba(25,47,64,.10)}
+.about-tab-number{font-size:11px;letter-spacing:.12em;color:#7c9fa1;align-self:flex-start;padding-top:4px}
+.about-tab-copy{display:flex;flex-direction:column;gap:7px}
+.about-tab-copy strong{font-size:16px;font-weight:700}
+.about-tab-copy small{font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.16em;color:#8ba0a3}
+.about-tab.is-active .about-tab-copy small,.about-tab.is-active .about-tab-number{color:#a9c9c8}
+.about-tab-arrow{margin-left:auto;font-size:18px;color:#83a6a8;transition:transform .2s}
+.about-tab.is-active .about-tab-arrow{color:#b9d5d3;transform:translate(2px,-2px)}
+.about-panels{min-width:0}
+.about-panel{height:100%;min-height:300px;padding:27px 30px 25px;background:rgba(255,255,255,.66);border:1px solid #dce4e0;border-radius:5px;animation:aboutFade .24s ease}
+.about-panel[hidden]{display:none}
+@keyframes aboutFade{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.about-panel-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.about-panel-kicker{font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.18em;color:#6f999d;font-weight:800}
+.about-panel-top h3{font-size:23px;letter-spacing:-.035em;color:var(--navy);margin:9px 0 0}
+.about-panel-index{font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.14em;color:#9aa8a8}
+.about-panel-intro{font-size:12px;line-height:1.9;color:#6c7a7e;margin:13px 0 19px;max-width:700px}
+.journey-timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid #dce5e1;padding-top:18px}
+.journey-item{position:relative;padding:0 15px 0 0;min-width:0}
+.journey-dot{position:absolute;top:-23px;left:0;width:8px;height:8px;border-radius:50%;background:#6f9da0;box-shadow:0 0 0 5px #edf3ef}
+.journey-meta{font-size:10px;color:#6e9699;margin-bottom:9px}
+.journey-item h4{font-size:13px;line-height:1.5;color:var(--navy);margin:0 0 7px}
+.journey-item p{font-size:10px;line-height:1.85;color:#758187;margin:0}
+.life-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.life-card{position:relative;min-height:150px;padding:17px 14px 15px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #e0e7e3;border-radius:4px;overflow:hidden;background:#f4f6f2}
+.life-card:after{content:"";position:absolute;width:110px;height:110px;border:1px solid rgba(83,128,132,.15);border-radius:50%;right:-42px;top:-45px}
+.life-photo{background:linear-gradient(145deg,#e6eeea,#f7f6f0)}
+.life-tennis{background:linear-gradient(145deg,#edf0df,#f7f6f0)}
+.life-travel{background:linear-gradient(145deg,#e5edef,#f7f6f0)}
+.life-film{background:linear-gradient(145deg,#e9e9e4,#f7f6f0)}
+.life-symbol{font-family:Manrope,sans-serif;font-size:25px;line-height:1;color:#6d999d}
+.life-card h4{font-size:15px;color:var(--navy);margin:0 0 6px}
+.life-card p{font-size:10px;line-height:1.75;color:#718087;margin:0}
+.life-card-no{position:absolute;right:12px;bottom:12px;font-family:Manrope,sans-serif;font-size:9px;letter-spacing:.12em;color:#9ba9a7}
+.life-note{font-size:10px;line-height:1.8;color:#82908f;margin:13px 0 0}
+@media(max-width:950px){
+ .about-explorer{grid-template-columns:minmax(185px,.65fr) minmax(0,1.6fr);gap:12px}
+ .about-panel{padding:23px 20px}
+ .journey-timeline{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
+ .journey-item:nth-child(3),.journey-item:nth-child(4){padding-top:4px}
+ .journey-item:nth-child(3) .journey-dot,.journey-item:nth-child(4) .journey-dot{top:-19px}
+ .life-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .about-section{padding:58px 0 62px}
+ .about-heading{align-items:flex-start;gap:15px;flex-direction:column;margin-bottom:22px}
+ .about-heading h2{font-size:34px}
+ .about-heading>p{font-size:11px}
+ .about-explorer{grid-template-columns:1fr;gap:12px}
+ .about-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .about-tab{min-height:78px;padding:13px 11px;gap:9px}
+ .about-tab-copy strong{font-size:14px}
+ .about-tab-copy small{font-size:8px;letter-spacing:.1em}
+ .about-tab-arrow{font-size:15px}
+ .about-panel{min-height:0;padding:21px 16px}
+ .about-panel-top h3{font-size:20px}
+ .about-panel-intro{font-size:11px}
+ .journey-timeline{grid-template-columns:1fr;gap:15px;padding-top:5px;border-top:0;border-left:1px solid #dce5e1;margin-left:4px;padding-left:17px}
+ .journey-item{padding:0 0 0 0}
+ .journey-dot{top:4px;left:-22px}
+ .journey-item:nth-child(3),.journey-item:nth-child(4){padding-top:0}
+ .journey-item:nth-child(3) .journey-dot,.journey-item:nth-child(4) .journey-dot{top:4px}
+ .journey-meta{margin-bottom:4px}
+ .journey-item h4{font-size:13px}
+ .journey-item p{font-size:10px}
+ .life-grid{gap:8px}
+ .life-card{min-height:145px;padding:14px 11px}
+ .life-card p{font-size:9px}
+}
