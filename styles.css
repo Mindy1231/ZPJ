@@ -351,3 +351,25 @@
     background:none !important;
   }
 }
+
+
+/* Gentle saturation lift: keep the warm neutral base, enrich teal accents and artwork slightly. */
+:root{
+  --blue:#438194;
+  --navy:#192f40;
+}
+.hero-copy .eyebrow,
+.hero-copy h1 em,
+.hero-skills b,
+.about-link:hover{
+  color:#4b8798;
+}
+.hero-art-person .hero-art-image{
+  filter:saturate(1.08) !important;
+}
+.project-visual img{
+  filter:saturate(1.05);
+}
+.about-section{
+  background:#e7eeeb;
+}
