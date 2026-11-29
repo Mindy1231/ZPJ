@@ -437,8 +437,11 @@
  .about-heading h2{font-size:28px}
  .about-heading>p{font-size:11px}
  .about-explorer{grid-template-columns:1fr;gap:12px}
- .about-character{position:static;width:auto;justify-content:flex-end;margin-top:-2px}
+ .about-inner{display:flex;flex-direction:column}
+ .about-heading{order:1}
+ .about-character{position:static;order:2;width:auto;justify-content:flex-end;margin:0 0 12px}
  .about-character img{width:66px;max-height:105px}
+ .about-explorer{order:3}
  .about-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
  .about-tab{min-height:78px;padding:13px 11px;gap:9px}
  .about-tab-copy strong{font-size:14px}
