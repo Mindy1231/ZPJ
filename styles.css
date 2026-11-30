@@ -584,3 +584,10 @@
   .cap-grid article{padding:14px 0 4px}
   .cap-grid h3{margin:14px 0 8px}
 }
+
+
+/* Case metadata: quiet labels, not interactive chips */
+.case-tags{display:flex;flex-wrap:wrap;align-items:center;gap:0;margin:23px 0;}
+.case-tags span{display:inline-block;padding:2px 13px;border:0;border-left:1px solid #cbd5d2;border-radius:0;background:transparent;color:#687a7e;font-size:11px;line-height:1.6;cursor:default;}
+.case-tags span:first-child{padding-left:0;border-left:0;}
+@media(max-width:650px){.case-tags{row-gap:8px;}.case-tags span{padding:1px 10px;border-left:1px solid #cbd5d2;}.case-tags span:first-child{padding-left:0;border-left:0;}}
