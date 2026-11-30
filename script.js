@@ -30,3 +30,16 @@ if(aboutTabs.length&&aboutPanels.length){
     });
   });
 }
+
+
+/* Timeline cards expand on tap/click for touch and keyboard users */
+document.querySelectorAll('.journey-item[role="button"]').forEach(item=>{
+  const toggle=()=>{
+    const expanded=item.classList.toggle('is-expanded');
+    item.setAttribute('aria-expanded',String(expanded));
+  };
+  item.addEventListener('click',toggle);
+  item.addEventListener('keydown',event=>{
+    if(event.key==='Enter'||event.key===' '){event.preventDefault();toggle();}
+  });
+});
