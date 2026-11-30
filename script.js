@@ -100,7 +100,12 @@ function bindGreenTabs(tabSelector,panelSelector,onActivate){
 }
 bindGreenTabs('[data-green-module-tab]','[data-green-module-panel]');
 bindGreenTabs('[data-green-recycle-tab]','[data-green-recycle-panel]');
-bindGreenTabs('[data-green-character-tab]','[data-green-character-tab]',key=>{
+document.querySelectorAll('[data-green-character-tab]').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+  const key=tab.dataset.greenCharacterTab;
+  document.querySelectorAll('[data-green-character-tab]').forEach(item=>{
+    const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));
+  });
   const image=document.querySelector('[data-green-character-image]');
   const caption=document.querySelector('[data-green-character-caption]');
   const sources={
@@ -109,4 +114,5 @@ bindGreenTabs('[data-green-character-tab]','[data-green-character-tab]',key=>{
     expressions:['assets/green-loop-approved-assets/green-loop-character-expressions.webp','五种表情覆盖提示、疑问、反馈与鼓励等场景。','小环角色五种表情规范']
   };
   const item=sources[key];if(image&&item){image.src=item[0];image.alt=item[2];}if(caption&&item)caption.textContent=item[1];
+  });
 });
