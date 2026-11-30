@@ -612,3 +612,13 @@
 @keyframes metricReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.case-metrics{margin-top:24px}.case-metrics .case-facts{grid-template-columns:1fr;gap:9px}.case-fact{min-height:82px;padding:14px 42px 14px 17px}.case-fact strong{font-size:25px}.case-fact span{margin-top:4px}.case-fact i{right:16px;bottom:14px}.metric-panel{padding:20px 17px}.metric-timeline{grid-template-columns:1fr 1fr;gap:16px}.metric-feature-grid{grid-template-columns:1fr 1fr}.metric-deliverables{grid-template-columns:1fr}.metric-brand{align-items:flex-start;flex-direction:column}.metric-interface-summary{flex-direction:column;gap:8px}}
 @media(max-width:420px){.metric-timeline,.metric-feature-grid,.metric-state-list{grid-template-columns:1fr}.metric-panel-head h3{font-size:18px}}
+
+/* Project 01: vertical milestone timeline */
+.metric-timeline--project{display:flex;flex-direction:column;gap:0;position:relative;padding:4px 0 4px 5px}
+.metric-timeline--project>div{position:relative;border-left:1px solid #cbd8d1;padding:0 0 25px 27px;margin-left:8px}
+.metric-timeline--project>div:last-child{padding-bottom:0;border-left-color:transparent}
+.metric-timeline--project>div:before{content:"";position:absolute;left:-6px;top:2px;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid #78978a;box-sizing:border-box}
+.metric-timeline--project>div:first-child:before{background:#78978a}
+.metric-timeline--project b{display:inline-block;font-size:9px;letter-spacing:.12em;color:var(--blue);font-weight:800}
+.metric-timeline--project h4{font-size:14px;margin:5px 0 5px;color:var(--navy)}
+.metric-timeline--project p{font-size:12px;line-height:1.8;color:#718087;max-width:620px}
