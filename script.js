@@ -72,3 +72,41 @@ document.querySelectorAll('[data-case-tabs]').forEach(group=>{
  const activate=(tab,focus=false)=>{const target=tab.dataset.caseTab;tabs.forEach(item=>{const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));item.tabIndex=active?0:-1;});panels.forEach(panel=>panel.hidden=panel.dataset.casePanel!==target);if(focus)tab.focus();};
  tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activate(tab));tab.addEventListener('keydown',event=>{if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(event.key)){event.preventDefault();const forward=event.key==='ArrowRight'||event.key==='ArrowDown';activate(tabs[(index+(forward?1:-1)+tabs.length)%tabs.length],true);}});});
 });
+
+
+/* Green Loop: character, module and recycling tabs */
+function bindGreenTabs(tabSelector,panelSelector,onActivate){
+  const tabs=[...document.querySelectorAll(tabSelector)];
+  const panels=[...document.querySelectorAll(panelSelector)];
+  if(!tabs.length||!panels.length)return;
+  const activate=(tab,focus=false)=>{
+    const key=tab.dataset[Object.keys(tab.dataset).find(k=>k.endsWith('Tab'))];
+    tabs.forEach(item=>{const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));item.tabIndex=active?0:-1;});
+    panels.forEach(panel=>panel.hidden=panel.dataset[Object.keys(panel.dataset).find(k=>k.endsWith('Panel'))]!==key);
+    if(onActivate)onActivate(key);
+    if(focus)tab.focus();
+  };
+  tabs.forEach((tab,index)=>{
+    tab.tabIndex=tab.classList.contains('is-active')?0:-1;
+    tab.addEventListener('click',()=>activate(tab));
+    tab.addEventListener('keydown',event=>{
+      if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(event.key)){
+        event.preventDefault();
+        const forward=event.key==='ArrowRight'||event.key==='ArrowDown';
+        activate(tabs[(index+(forward?1:-1)+tabs.length)%tabs.length],true);
+      }
+    });
+  });
+}
+bindGreenTabs('[data-green-module-tab]','[data-green-module-panel]');
+bindGreenTabs('[data-green-recycle-tab]','[data-green-recycle-panel]');
+bindGreenTabs('[data-green-character-tab]','[data-green-character-tab]',key=>{
+  const image=document.querySelector('[data-green-character-image]');
+  const caption=document.querySelector('[data-green-character-caption]');
+  const sources={
+    front:['assets/green-loop-approved-assets/green-loop-character-front.webp','标准正面造型，用于品牌展示与主要引导场景。','小环角色正面造型'],
+    side:['assets/green-loop-approved-assets/green-loop-character-side.webp','侧面造型，用于角色动态与场景延展。','小环角色侧面造型'],
+    expressions:['assets/green-loop-approved-assets/green-loop-character-expressions.webp','五种表情覆盖提示、疑问、反馈与鼓励等场景。','小环角色五种表情规范']
+  };
+  const item=sources[key];if(image&&item){image.src=item[0];image.alt=item[2];}if(caption&&item)caption.textContent=item[1];
+});
