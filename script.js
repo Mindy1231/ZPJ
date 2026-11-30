@@ -43,3 +43,24 @@ document.querySelectorAll('.journey-item[role="button"]').forEach(item=>{
     if(event.key==='Enter'||event.key===' '){event.preventDefault();toggle();}
   });
 });
+
+/* Unified project metric accordion: one open panel per project */
+document.querySelectorAll('[data-metrics-accordion]').forEach(group=>{
+  const toggles=[...group.querySelectorAll('[data-metric-toggle]')];
+  const panels=[...group.querySelectorAll('[data-metric-panel]')];
+  const closeAll=()=>{
+    toggles.forEach(button=>button.setAttribute('aria-expanded','false'));
+    panels.forEach(panel=>panel.hidden=true);
+  };
+  toggles.forEach((button,index)=>{
+    button.addEventListener('click',()=>{
+      const shouldOpen=button.getAttribute('aria-expanded')!=='true';
+      closeAll();
+      if(shouldOpen){
+        button.setAttribute('aria-expanded','true');
+        panels[index].hidden=false;
+      }
+    });
+  });
+  group.querySelectorAll('[data-metric-close]').forEach(button=>button.addEventListener('click',closeAll));
+});
