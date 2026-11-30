@@ -43,3 +43,32 @@ document.querySelectorAll('.journey-item[role="button"]').forEach(item=>{
     if(event.key==='Enter'||event.key===' '){event.preventDefault();toggle();}
   });
 });
+
+/* Unified project metric accordion: one open panel per project */
+document.querySelectorAll('[data-metrics-accordion]').forEach(group=>{
+  const toggles=[...group.querySelectorAll('[data-metric-toggle]')];
+  const panels=[...group.querySelectorAll('[data-metric-panel]')];
+  const closeAll=()=>{
+    toggles.forEach(button=>button.setAttribute('aria-expanded','false'));
+    panels.forEach(panel=>panel.hidden=true);
+  };
+  toggles.forEach((button,index)=>{
+    button.addEventListener('click',()=>{
+      const shouldOpen=button.getAttribute('aria-expanded')!=='true';
+      closeAll();
+      if(shouldOpen){
+        button.setAttribute('aria-expanded','true');
+        panels[index].hidden=false;
+      }
+    });
+  });
+  group.querySelectorAll('[data-metric-close]').forEach(button=>button.addEventListener('click',closeAll));
+});
+
+/* Accessible tabs for Project 01 */
+document.querySelectorAll('[data-case-tabs]').forEach(group=>{
+ const tabs=[...group.querySelectorAll('[data-case-tab]')],panels=[...group.querySelectorAll('[data-case-panel]')];
+ tabs.forEach((item,index)=>{item.tabIndex=item.classList.contains('is-active')?0:-1;});
+ const activate=(tab,focus=false)=>{const target=tab.dataset.caseTab;tabs.forEach(item=>{const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));item.tabIndex=active?0:-1;});panels.forEach(panel=>panel.hidden=panel.dataset.casePanel!==target);if(focus)tab.focus();};
+ tabs.forEach((tab,index)=>{tab.addEventListener('click',()=>activate(tab));tab.addEventListener('keydown',event=>{if(['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'].includes(event.key)){event.preventDefault();const forward=event.key==='ArrowRight'||event.key==='ArrowDown';activate(tabs[(index+(forward?1:-1)+tabs.length)%tabs.length],true);}});});
+});
