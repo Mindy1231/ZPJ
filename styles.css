@@ -565,3 +565,50 @@
  #panel-life .life-card .life-image{height:82px}
  #panel-life .life-card .life-copy{padding-top:10px}
 }
+
+
+/* Journey timeline: show all experience details and use a balanced two-column layout */
+#panel-journey .journey-panel-intro{max-width:760px}
+#panel-journey .journey-timeline{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:24px;
+  row-gap:22px;
+  min-height:0;
+  padding:18px 0 4px;
+  align-content:start;
+}
+#panel-journey .journey-item{
+  padding:0 12px 8px 0;
+  cursor:default;
+  background:transparent;
+}
+#panel-journey .journey-item p{
+  max-height:none;
+  height:auto;
+  overflow:visible;
+  opacity:1;
+  margin:6px 0 0;
+  transition:none;
+}
+#panel-journey .journey-item:hover,
+#panel-journey .journey-item:focus-visible,
+#panel-journey .journey-item.is-expanded{
+  padding:0 12px 8px 0;
+  background:transparent;
+  outline:none;
+}
+#panel-journey .journey-item:hover h4,
+#panel-journey .journey-item:focus-visible h4,
+#panel-journey .journey-item.is-expanded h4{color:var(--navy)}
+#panel-journey .journey-item .journey-dot{top:0}
+@media(max-width:650px){
+  #panel-journey .journey-timeline{
+    grid-template-columns:1fr;
+    row-gap:16px;
+    padding:5px 0 0 17px;
+  }
+  #panel-journey .journey-item{padding:0 0 5px}
+  #panel-journey .journey-item:hover,
+  #panel-journey .journey-item:focus-visible,
+  #panel-journey .journey-item.is-expanded{padding:0 0 5px}
+}
