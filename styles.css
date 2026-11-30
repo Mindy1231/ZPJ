@@ -461,3 +461,17 @@
  .life-card{min-height:160px;padding:0}.life-image{height:88px}.life-copy{padding:10px 9px 12px}
  .life-card p{font-size:9px}
 }
+
+/* About Me life cards: consistent image-led presentation */
+.life-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.life-card{min-width:0;overflow:hidden;border:1px solid #dce5e1;border-radius:8px;background:rgba(255,255,255,.72)}
+.life-card .life-image{height:148px;overflow:hidden;background:#e5ece8}
+.life-card .life-image img{display:block;width:100%;height:100%;object-fit:cover}
+.life-card.life-travel .life-image img{object-position:center 58%}
+.life-card.life-film .life-image img{object-fit:cover;object-position:center}
+.life-card .life-copy{padding:12px 14px 14px}
+.life-card .life-copy h4{margin:0 0 5px;font-size:15px;color:var(--ink)}
+.life-card .life-copy p{margin:0;font-size:12px;line-height:1.65;color:var(--muted)}
+.life-image-photo{background-image:url('https://frpyol0mhkke.compat.objectstorage.eu-frankfurt-1.oraclecloud.com/blogcms-assets/post_image/d852484c194b80c17f518fe075de3bac/porownanie-aparatow-bezlusterkowych-dla-poczatkujacych-i-amatorow.webp');background-size:cover;background-position:center}
+.life-image-tennis{background-image:url('https://www.atriumhotels.gr/app/uploads/2023/10/tennis-racket-new-tennis-ball-freshly-painted-tennis-court.jpg');background-size:cover;background-position:center}
+@media(max-width:650px){.life-grid{gap:10px}.life-card .life-image{height:112px}.life-card .life-copy{padding:10px}.life-card .life-copy p{font-size:11px}}
