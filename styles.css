@@ -497,7 +497,6 @@
  .life-card .life-copy{padding:7px 8px}
  .life-card .life-copy h4{font-size:12px}
  .life-card .life-copy p{font-size:9px}
- .journey-item p{max-height:none;opacity:1;margin-top:5px}
 }
 
 /* About Me interests: quiet editorial image row, not button-like cards */
@@ -567,48 +566,28 @@
 }
 
 
-/* Journey timeline: show all experience details and use a balanced two-column layout */
-#panel-journey .journey-panel-intro{max-width:760px}
-#panel-journey .journey-timeline{
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  column-gap:24px;
-  row-gap:22px;
+
+/* Capabilities: present as information, not interactive cards */
+.cap-grid{gap:24px}
+.cap-grid article{
   min-height:0;
-  padding:18px 0 4px;
-  align-content:start;
-}
-#panel-journey .journey-item{
-  padding:0 12px 8px 0;
-  cursor:default;
+  padding:18px 0 8px;
   background:transparent;
+  border:0;
+  border-top:1px solid #dce5e1;
 }
-#panel-journey .journey-item p{
-  max-height:none;
-  height:auto;
-  overflow:visible;
-  opacity:1;
-  margin:6px 0 0;
-  transition:none;
-}
-#panel-journey .journey-item:hover,
-#panel-journey .journey-item:focus-visible,
-#panel-journey .journey-item.is-expanded{
-  padding:0 12px 8px 0;
-  background:transparent;
-  outline:none;
-}
-#panel-journey .journey-item:hover h4,
-#panel-journey .journey-item:focus-visible h4,
-#panel-journey .journey-item.is-expanded h4{color:var(--navy)}
-#panel-journey .journey-item .journey-dot{top:0}
+.cap-grid article>span{display:block}
+.cap-grid h3{margin:18px 0 10px}
+.cap-grid p{max-width:260px}
 @media(max-width:650px){
-  #panel-journey .journey-timeline{
-    grid-template-columns:1fr;
-    row-gap:16px;
-    padding:5px 0 0 17px;
-  }
-  #panel-journey .journey-item{padding:0 0 5px}
-  #panel-journey .journey-item:hover,
-  #panel-journey .journey-item:focus-visible,
-  #panel-journey .journey-item.is-expanded{padding:0 0 5px}
+  .cap-grid{gap:18px 14px}
+  .cap-grid article{padding:14px 0 4px}
+  .cap-grid h3{margin:14px 0 8px}
 }
+
+
+/* Case metadata: quiet labels, not interactive chips */
+.case-tags{display:flex;flex-wrap:wrap;align-items:center;gap:0;margin:23px 0;}
+.case-tags span{display:inline-block;padding:2px 13px;border:0;border-left:1px solid #cbd5d2;border-radius:0;background:transparent;color:#687a7e;font-size:11px;line-height:1.6;cursor:default;}
+.case-tags span:first-child{padding-left:0;border-left:0;}
+@media(max-width:650px){.case-tags{row-gap:8px;}.case-tags span{padding:1px 10px;border-left:1px solid #cbd5d2;}.case-tags span:first-child{padding-left:0;border-left:0;}}
