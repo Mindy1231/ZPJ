@@ -947,3 +947,19 @@
  .green-module-tabs button b{font-size:15px}
  .green-recycle-detail ol{grid-template-columns:1fr 1fr}
 }
+
+/* Green Loop brand identity: split the original specification board into readable crops */
+.green-brand-system{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.green-brand-crop{margin:0;min-width:0;background:#f3f0e7;border:1px solid #e5e2d8;padding:12px;display:flex;flex-direction:column;overflow:hidden}
+.green-brand-crop-image{width:100%;background-image:url('assets/green-loop-approved-assets/green-loop-brand-system.webp');background-repeat:no-repeat;background-color:#f3f0e7}
+.green-brand-logo-crop .green-brand-crop-image{aspect-ratio:1.873;background-size:246% auto;background-position:7.4% 35.8%}
+.green-brand-support{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;min-height:0}
+.green-brand-palette-crop .green-brand-crop-image{aspect-ratio:1.63;background-size:213.33% auto;background-position:92.35% 43.18%}
+.green-brand-components-crop .green-brand-crop-image{aspect-ratio:4.4;background-size:213.33% auto;background-position:92.35% 88.36%}
+.green-brand-crop figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;padding:10px 3px 0;color:#758176;font-size:9px;letter-spacing:.1em}
+.green-brand-crop figcaption span{letter-spacing:0;color:#8a9288}
+.green-brand-note{margin:18px 0 30px;padding:18px 22px;background:#edf0e7;border:1px solid #e0e6dc;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center}
+.green-brand-note .green-kicker{grid-column:1/-1}
+.green-brand-note h3{margin:6px 0;font-size:20px;color:#293b30}
+.green-brand-note p{margin:6px 0;color:#718078;font-size:12px;line-height:1.8}
+@media(max-width:760px){.green-brand-system{grid-template-columns:1fr}.green-brand-support{grid-template-rows:auto auto}.green-brand-logo-crop .green-brand-crop-image{aspect-ratio:1.873}.green-brand-note{display:block}}
