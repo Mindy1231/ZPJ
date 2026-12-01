@@ -242,8 +242,12 @@
 
   <section class="case-section green-recycle-section">
     <div class="case-section-head"><div><div class="eyebrow">05 / RECYCLE EXPERIENCE</div><h2>双路径回收流程</h2></div><p>我设计上门回收与自行寄送两种选择，并将后续订单状态统一起来。</p></div>
-    <div class="green-recycle-paths">
-      <article class="green-recycle-path green-pickup-path">
+    <div class="green-recycle-switch" role="tablist" aria-label="选择回收方式">
+      <button type="button" class="is-active" data-green-recycle-tab="pickup" role="tab" aria-selected="true"><span>A</span><b>上门回收</b><small>预约时间，由回收人员上门取件</small></button>
+      <button type="button" data-green-recycle-tab="post" role="tab" aria-selected="false"><span>B</span><b>自行寄送</b><small>自行打包寄出，回收点签收称重</small></button>
+    </div>
+    <div class="green-recycle-path-panels" aria-live="polite">
+      <article class="green-recycle-path green-pickup-path" data-green-recycle-panel="pickup">
         <div class="green-path-heading"><span>A / PICKUP</span><h3>上门回收</h3><p>预约时间，由回收人员上门取件</p></div>
         <div class="green-pickup-steps" aria-label="上门回收步骤">
           <div><i>01</i><b>选择类别</b></div><span aria-hidden="true">→</span>
@@ -252,10 +256,10 @@
           <div><i>04</i><b>上门称重</b></div>
         </div>
       </article>
-      <article class="green-recycle-path green-post-path">
+      <article class="green-recycle-path green-post-path" data-green-recycle-panel="post" hidden>
         <div class="green-path-heading"><span>B / SELF-SHIPPING</span><h3>自行寄送</h3><p>自行打包寄出，回收点签收称重</p></div>
         <div class="green-post-road" aria-hidden="true">
-          <div class="green-road-line"><i></i><i></i><i></i></div>
+          <div class="green-road-line"></div>
           <svg class="green-road-car" viewBox="0 0 88 48" role="img" aria-label="寄送小车插画">
             <path d="M12 30h64l-5-15a6 6 0 0 0-6-4H31a7 7 0 0 0-6 4z" fill="#A9622F"/>
             <path d="M29 13h30l5 13H22z" fill="#F3F0E7"/>
@@ -271,8 +275,7 @@
     </div>
     <div class="green-recycle-common">
       <div class="green-recycle-common-heading"><span>SHARED ORDER FLOW</span><b>两种方式，共用一套订单流程</b></div>
-      <div class="green-order-flow"><div><b>提交信息</b><span>创建回收订单</span></div><i>→</i><div><b>回收确认</b><span>重量与结果确认</span></div><i>→</i><div><b>金币入账</b><span>更新个人账户</span></div><i>→</i><div><b>订单可查</b><span>查看处理状态</span></div></div>
-      <p>预估金币仅作参考，最终以称重结果为准。</p>
+      <div class="green-order-flow"><div><b>提交信息</b><span>创建回收订单</span></div><i aria-hidden="true">→</i><div><b>回收确认</b><span>重量与结果确认</span></div><i aria-hidden="true">→</i><div><b>金币入账</b><span>更新个人账户</span></div><i aria-hidden="true">→</i><div><b>订单可查</b><span>查看处理状态</span></div></div>
     </div>
   </section>
 
