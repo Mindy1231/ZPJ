@@ -1241,3 +1241,28 @@
  .green-pickup-steps>span{font-size:18px;font-weight:800}
  .green-order-flow>i{font-size:20px;transform:translateY(-6px)}
 }
+
+
+/* Recycling methods: expandable cards with a bottom-right plus indicator */
+.green-recycle-accordions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.green-recycle-accordion{min-width:0;border:1px solid #e4e6dc;border-radius:15px;background:#F3F0E7;overflow:hidden}
+.green-recycle-accordion>summary{position:relative;display:flex;align-items:flex-start;gap:16px;min-height:112px;padding:22px 58px 34px 22px;list-style:none;cursor:pointer}
+.green-recycle-accordion>summary::-webkit-details-marker{display:none}
+.green-recycle-accordion>summary:focus-visible{outline:2px solid #899B83;outline-offset:-4px;border-radius:14px}
+.green-accordion-letter{flex:0 0 auto;padding-top:3px;font:700 9px Manrope,sans-serif;letter-spacing:.13em;color:#899B83}
+.green-accordion-title{display:flex;flex-direction:column;gap:6px}
+.green-accordion-title>b{font-size:18px;color:#293B30}
+.green-accordion-title>small{font-size:11px;line-height:1.5;color:#778074}
+.green-recycle-accordion>summary>i{position:absolute;right:20px;bottom:15px;display:grid;place-items:center;width:25px;height:25px;border:1px solid #AAB8A3;border-radius:50%;font-size:20px;font-style:normal;font-weight:400;line-height:1;color:#344C3D;transition:transform .2s,background .2s,color .2s}
+.green-recycle-accordion[open]>summary{min-height:86px;padding-bottom:20px;border-bottom:1px solid #e0e4d9}
+.green-recycle-accordion[open]>summary>i{transform:rotate(45deg);background:#293B30;border-color:#293B30;color:#F3F0E7}
+.green-recycle-accordion .green-recycle-path{min-height:0;padding:16px 20px 20px;border:0;border-radius:0;background:transparent}
+.green-recycle-accordion .green-pickup-steps{margin-top:12px}
+.green-recycle-accordion .green-post-road{margin-top:0}
+.green-recycle-accordion .green-post-steps{margin-top:0}
+@media(max-width:760px){
+ .green-recycle-accordions{grid-template-columns:1fr;gap:10px}
+ .green-recycle-accordion>summary{min-height:94px;padding:18px 54px 30px 18px}
+ .green-recycle-accordion[open]>summary{min-height:76px;padding-bottom:16px}
+ .green-recycle-accordion .green-recycle-path{padding:14px 16px 18px}
+}
