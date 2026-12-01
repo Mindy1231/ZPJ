@@ -970,7 +970,3 @@
 .green-brand-logo-crop .green-brand-crop-image{background-color:#F6EEDF;mix-blend-mode:multiply}
 .green-character-stage{background:transparent}
 
-
-/* Enlarge the expression lineup while keeping its right edge aligned with the original stage boundary. */
-.green-character-stage.is-expressions img{width:140%;height:100%;max-width:none;object-fit:contain;object-position:right center;transform:translateX(-28.571%);}
-@media(max-width:760px){.green-character-stage.is-expressions img{width:132%;transform:translateX(-24.242%);}}
