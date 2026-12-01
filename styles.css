@@ -1039,8 +1039,7 @@
 .green-component-sample{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:15px;padding:16px 14px;background:#fff;border:1px solid #e1e5dc;border-radius:12px}
 .green-component-index{font-size:9px;letter-spacing:.1em;color:#899B83;font-weight:800}
 .green-component-sample>b{font-size:12px;color:#536354}
-.green-demo-button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:13px 12px;background:#344C3D;color:#fff;border-radius:999px;font-size:11px;font-weight:700}
-.green-demo-button>span{font-size:15px}
+.green-demo-button{display:flex;align-items:center;width:100%;min-height:73px;padding:12px 0;background:transparent;color:#344C3D;border-top:1px solid #e1e5dc;border-bottom:1px solid #e1e5dc;border-radius:0;font-size:14px;font-weight:800;letter-spacing:.02em}
 .green-demo-card{width:100%;min-height:73px;padding:13px;background:#F3F0E7;border:1px solid #D6DDCC;border-radius:10px;display:flex;flex-direction:column;gap:8px}
 .green-demo-card i{display:block;width:76%;height:7px;background:#899B83;border-radius:99px;opacity:.45}
 .green-demo-card i:nth-child(2){width:54%;opacity:.3}
