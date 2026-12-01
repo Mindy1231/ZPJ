@@ -1110,3 +1110,9 @@
 /* Homepage lead line break: desktop only */
 @media (min-width:651px){.hero-lead .desktop-line-break{display:block}}
 @media (max-width:650px){.hero-lead .desktop-line-break{display:inline}}
+
+/* Keep the shortened supporting lines on one row on mobile */
+@media(max-width:650px){
+ .section-head>p{white-space:nowrap;font-size:11px;letter-spacing:-.02em}
+ .case-section-head p{white-space:nowrap;font-size:10px;letter-spacing:-.025em}
+}
