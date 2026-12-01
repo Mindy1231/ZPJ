@@ -1410,3 +1410,44 @@
  .flood-role-list{grid-template-columns:1fr}
  .flood-role-list>div{padding:14px 0}
 }
+
+/* Project 03 feature switcher */
+.flood-module-switcher{margin-top:24px}
+.flood-module-tabs{display:flex;gap:7px;overflow-x:auto;padding:0 0 12px;border-bottom:1px solid #dfe6dd;scrollbar-width:thin}
+.flood-module-tab{flex:1 0 auto;min-height:42px;padding:10px 13px;border:1px solid #dce3da;border-radius:6px;background:#f5f6f1;color:#647263;font:500 11px inherit;white-space:nowrap;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.flood-module-tab:hover{border-color:#9aaa95;color:#344c3d}
+.flood-module-tab.is-active{background:#344c3d;border-color:#344c3d;color:#f7f5ed}
+.flood-module-tab:focus-visible{outline:2px solid #899b83;outline-offset:3px}
+.flood-module-panels{padding-top:20px}
+.flood-module-panel{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(22px,5vw,64px);align-items:center;min-height:260px;animation:floodPanelIn .24s ease}
+.flood-module-panel[hidden]{display:none}
+.flood-module-panel .flood-module-visual{min-height:245px;padding:22px}
+.flood-module-panel .flood-module-copy{max-width:440px}
+.flood-module-panel .flood-module-copy h3{font-size:22px;margin:12px 0}
+.flood-module-panel .flood-module-copy p{font-size:13px;line-height:1.9}
+.flood-module-panel .flood-module-copy ul{margin:16px 0 0;padding:13px 0 0 17px;border-top:1px solid #e1e6dd;color:#677466;font-size:11px;line-height:2.1}
+.flood-module-panel .flood-visual-route svg{height:150px}
+.flood-module-panel .flood-phone-scene{width:135px;height:180px}
+.flood-module-panel .flood-scene-arrow{top:45px;left:57px;font-size:39px}
+.flood-module-panel .flood-scene-distance{top:10px;left:10px;font-size:8px}
+.flood-module-panel .flood-scene-target{right:9px;bottom:26px;font-size:8px}
+.flood-module-panel .flood-alert-level{padding:17px;margin:20px 0 14px}
+.flood-module-panel .flood-alert-line{padding:10px 2px}
+.flood-module-panel .flood-sos-contact{padding:13px}
+.flood-module-panel .flood-mini-alert{padding:15px}
+.flood-module-panel .flood-mini-stats>span{padding:12px}
+@keyframes floodPanelIn{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){
+ .flood-module-tabs{justify-content:flex-start}
+ .flood-module-tab{flex:0 0 auto}
+ .flood-module-panel{grid-template-columns:1fr;gap:18px;min-height:0}
+ .flood-module-panel .flood-module-visual{min-height:215px}
+ .flood-module-panel .flood-module-copy{max-width:none}
+}
+@media(max-width:480px){
+ .flood-module-tabs{gap:6px}
+ .flood-module-tab{min-height:39px;padding:9px 11px;font-size:10px}
+ .flood-module-panels{padding-top:16px}
+ .flood-module-panel .flood-module-visual{min-height:205px;padding:17px}
+ .flood-module-panel .flood-module-copy h3{font-size:19px}
+}
