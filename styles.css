@@ -1194,3 +1194,41 @@
  .green-road-car{left:55%;width:68px}
  .green-recycle-common-heading>b{font-size:12px}
 }
+
+
+/* Project 02 recycling route tabs and aligned process connectors */
+.green-recycle-section .green-recycle-switch{margin-bottom:14px}
+.green-recycle-section .green-recycle-switch button{transition:background .2s,border-color .2s}
+.green-recycle-section .green-recycle-switch button.is-active{background:#293B30;border-color:#293B30;color:#F3F0E7}
+.green-recycle-section .green-recycle-switch button.is-active>span{background:#D6DDCC;color:#293B30}
+.green-recycle-section .green-recycle-switch button.is-active small{color:#D6DDCC}
+.green-recycle-path-panels{min-width:0}
+.green-recycle-path-panels>[hidden]{display:none!important}
+.green-recycle-path{min-height:190px}
+.green-pickup-steps{position:relative;grid-template-columns:1fr 20px 1fr 20px 1fr 20px 1fr;align-items:start;margin-top:30px;padding-top:0}
+.green-pickup-steps:before{content:"";position:absolute;left:14px;right:14px;top:14px;height:2px;background:#B9C7B3;z-index:0}
+.green-pickup-steps>div{position:relative;z-index:1;align-items:center;text-align:center;gap:10px}
+.green-pickup-steps>div>i{outline:5px solid #F3F0E7}
+.green-pickup-steps>span{position:relative;z-index:2;margin-top:5px;line-height:20px;background:#F3F0E7}
+.green-post-road{height:44px;margin:10px 0 0}
+.green-road-car{top:-2px}
+.green-post-steps{margin-top:0}
+.green-recycle-common-heading{margin-bottom:18px}
+.green-order-flow{align-items:center}
+.green-order-flow>div{justify-content:center;min-height:44px}
+.green-order-flow>i{align-self:center;justify-self:center;line-height:1}
+@media(max-width:760px){
+ .green-recycle-section .green-recycle-switch{grid-template-columns:1fr 1fr}
+ .green-pickup-steps{margin-top:24px}
+ .green-pickup-steps:before{left:12px;right:12px;top:12px}
+ .green-pickup-steps>div>i{outline-width:4px}
+ .green-post-road{margin-top:7px;height:40px}
+}
+@media(max-width:480px){
+ .green-pickup-steps{grid-template-columns:1fr 10px 1fr 10px 1fr 10px 1fr}
+ .green-pickup-steps:before{left:11px;right:11px;top:12px}
+ .green-pickup-steps>span{font-size:12px}
+ .green-post-road{height:36px;margin-top:4px}
+ .green-road-car{width:66px;top:-4px}
+ .green-post-steps{margin-top:0}
+}
