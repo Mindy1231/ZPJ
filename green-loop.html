@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>塑料回收与智能种植产品设计｜张萌作品集</title>
 <meta name="description" content="绿意循环：围绕塑料回收、价值兑换与家庭智能种植的品牌与数字产品设计。">
-<link rel="stylesheet" href="styles.css?v=20261201-expressions-original">
+<link rel="stylesheet" href="styles.css?v=20261201-brand-interactive">
 </head>
 <body>
 <header class="case-header">
@@ -53,26 +53,24 @@
 
   <section class="case-section">
     <div class="case-section-head"><div><div class="eyebrow">01 / BRAND IDENTITY</div><h2>品牌视觉识别</h2></div><p>通过标志、色彩与组件建立统一的品牌视觉语言。</p></div>
-    <div class="green-brand-system">
-      <figure class="green-brand-crop green-brand-logo-crop">
-        <div class="green-brand-crop-image" role="img" aria-label="绿意循环图形标志与中英文标准字"></div>
-        <figcaption>01 / LOGO SYSTEM <span>图形标志 · 中英文标准字</span></figcaption>
-      </figure>
-      <div class="green-brand-support">
-        <figure class="green-brand-crop green-brand-palette-crop">
-          <div class="green-brand-crop-image" role="img" aria-label="绿意循环六色品牌色彩规范"></div>
-          <figcaption>02 / BRAND PALETTE <span>六色规范 · 建议使用比例</span></figcaption>
-        </figure>
-        <figure class="green-brand-crop green-brand-components-crop">
-          <div class="green-brand-crop-image" role="img" aria-label="绿意循环界面组件规范，包括按钮、卡片、标签和输入框"></div>
-          <figcaption>03 / UI COMPONENTS <span>按钮 · 卡片 · 状态标签 · 输入框</span></figcaption>
-        </figure>
-      </div>
+    <div class="green-brand-tabs" role="tablist" aria-label="品牌视觉规范">
+      <button type="button" class="is-active" data-green-brand-tab="logo" role="tab" aria-selected="true">标志规范</button>
+      <button type="button" data-green-brand-tab="palette" role="tab" aria-selected="false">品牌色彩</button>
+      <button type="button" data-green-brand-tab="components" role="tab" aria-selected="false">界面组件</button>
     </div>
-    <div class="green-brand-note">
-      <span class="green-kicker">BRAND SYSTEM</span>
-      <h3>自然循环与生长</h3>
-      <p>以叶片轮廓、种子形态与循环符号建立识别。六色规范与界面组件共同构成统一的视觉语言。</p>
+    <div class="green-brand-system">
+      <figure class="green-brand-crop green-brand-logo-crop is-active" data-green-brand-panel="logo">
+        <div class="green-brand-crop-image" role="img" aria-label="绿意循环图形标志与中英文标准字"></div>
+        <figcaption><strong>LOGO SYSTEM</strong><span>图形标志 · 中英文标准字</span></figcaption>
+      </figure>
+      <figure class="green-brand-crop green-brand-palette-crop" data-green-brand-panel="palette" hidden>
+        <div class="green-brand-crop-image" role="img" aria-label="绿意循环六色品牌色彩规范"></div>
+        <figcaption><strong>BRAND PALETTE</strong><span>六色规范 · 色彩搭配</span></figcaption>
+      </figure>
+      <figure class="green-brand-crop green-brand-components-crop" data-green-brand-panel="components" hidden>
+        <div class="green-brand-crop-image" role="img" aria-label="绿意循环界面组件规范，包括按钮、卡片、标签和输入框"></div>
+        <figcaption><strong>UI COMPONENTS</strong><span>按钮 · 卡片 · 状态标签 · 输入框</span></figcaption>
+      </figure>
     </div>
   </section>
 
