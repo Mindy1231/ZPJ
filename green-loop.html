@@ -240,24 +240,40 @@
     <p class="green-ui-note"></p>
   </section>
 
-  <section class="case-section">
-    <div class="case-section-head"><div><div class="eyebrow">05 / RECYCLE EXPERIENCE</div><h2>双路径回收流程</h2></div><p>我保留自行寄送，并将上门回收作为另一种可选服务；两条路径在回收确认后合流。</p></div>
-    <div class="green-recycle-switch" role="tablist" aria-label="选择回收方式">
-      <button type="button" class="is-active" data-green-recycle-tab="pickup" role="tab" aria-selected="true"><span>A</span><b>上门回收</b><small>适合不方便自行寄送的用户</small></button>
-      <button type="button" data-green-recycle-tab="post" role="tab" aria-selected="false"><span>B</span><b>自行寄送</b><small>适合希望自主安排寄件的用户</small></button>
+  <section class="case-section green-recycle-section">
+    <div class="case-section-head"><div><div class="eyebrow">05 / RECYCLE EXPERIENCE</div><h2>双路径回收流程</h2></div><p>我设计上门回收与自行寄送两种选择，并将后续订单状态统一起来。</p></div>
+    <div class="green-recycle-paths">
+      <article class="green-recycle-path green-pickup-path">
+        <div class="green-path-heading"><span>A / PICKUP</span><h3>上门回收</h3><p>预约时间，由回收人员上门取件</p></div>
+        <div class="green-pickup-steps" aria-label="上门回收步骤">
+          <div><i>01</i><b>选择类别</b></div><span aria-hidden="true">→</span>
+          <div><i>02</i><b>填写地址</b></div><span aria-hidden="true">→</span>
+          <div><i>03</i><b>预约时段</b></div><span aria-hidden="true">→</span>
+          <div><i>04</i><b>上门称重</b></div>
+        </div>
+      </article>
+      <article class="green-recycle-path green-post-path">
+        <div class="green-path-heading"><span>B / SELF-SHIPPING</span><h3>自行寄送</h3><p>自行打包寄出，回收点签收称重</p></div>
+        <div class="green-post-road" aria-hidden="true">
+          <div class="green-road-line"><i></i><i></i><i></i></div>
+          <svg class="green-road-car" viewBox="0 0 88 48" role="img" aria-label="寄送小车插画">
+            <path d="M12 30h64l-5-15a6 6 0 0 0-6-4H31a7 7 0 0 0-6 4z" fill="#A9622F"/>
+            <path d="M29 13h30l5 13H22z" fill="#F3F0E7"/>
+            <path d="M8 29h72v8H8z" fill="#344C3D"/>
+            <circle cx="25" cy="38" r="6" fill="#293B30"/><circle cx="63" cy="38" r="6" fill="#293B30"/>
+            <circle cx="25" cy="38" r="2.5" fill="#F3F0E7"/><circle cx="63" cy="38" r="2.5" fill="#F3F0E7"/>
+          </svg>
+        </div>
+        <div class="green-post-steps" aria-label="自行寄送步骤">
+          <div><i>01</i><b>选择类别</b></div><div><i>02</i><b>生成寄送信息</b></div><div><i>03</i><b>打包寄出</b></div><div><i>04</i><b>签收称重</b></div>
+        </div>
+      </article>
     </div>
-    <div class="green-recycle-detail" aria-live="polite">
-      <div data-green-recycle-panel="pickup"><b>上门回收流程</b><ol><li>选择回收类别</li><li>填写回收地址</li><li>预约上门时段</li><li>现场交接与称重</li></ol></div>
-      <div data-green-recycle-panel="post" hidden><b>自行寄送流程</b><ol><li>选择回收类别</li><li>生成寄送信息</li><li>打包并自行寄出</li><li>回收点签收与称重</li></ol></div>
+    <div class="green-recycle-common">
+      <div class="green-recycle-common-heading"><span>SHARED ORDER FLOW</span><b>两种方式，共用一套订单流程</b></div>
+      <div class="green-order-flow"><div><b>提交信息</b><span>创建回收订单</span></div><i>→</i><div><b>回收确认</b><span>重量与结果确认</span></div><i>→</i><div><b>金币入账</b><span>更新个人账户</span></div><i>→</i><div><b>订单可查</b><span>查看处理状态</span></div></div>
+      <p>预估金币仅作参考，最终以称重结果为准。</p>
     </div>
-    <div class="green-order-flow"><div><b>提交信息</b><span>创建回收订单</span></div><i>→</i><div><b>回收确认</b><span>重量与结果确认</span></div><i>→</i><div><b>金币入账</b><span>更新个人账户</span></div><i>→</i><div><b>订单可查</b><span>查看处理状态</span></div></div>
-      <div class="green-growing-side">
-        <div><span>光照强度</span><b>720 lx</b><small>结合植物配置判断是否需要补光</small></div>
-        <div><span>环境温度</span><b>24°C</b><small>结合植物适宜范围判断是否需要通风或遮阴</small></div>
-        <div class="green-growth-timeline"><span>生长记录</span><div><i></i><i></i><i></i></div><small>第 1 天　　第 7 天　　第 12 天</small></div>
-      </div>
-    </div>
-    
   </section>
 
   <section class="case-section">
