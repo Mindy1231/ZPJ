@@ -1106,3 +1106,7 @@
  .green-logo-composition .green-logo-symbol{width:124px}
  .green-logo-composition .green-logo-construction{padding:16px}
 }
+
+/* Homepage lead line break: desktop only */
+@media (min-width:651px){.hero-lead .desktop-line-break{display:block}}
+@media (max-width:650px){.hero-lead .desktop-line-break{display:inline}}
