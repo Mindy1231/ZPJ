@@ -1142,5 +1142,3 @@
 .green-character-heading p{max-width:none;margin:0;color:#697366;font-size:12px;line-height:1.9;white-space:nowrap}
 @media(max-width:760px){.green-character{grid-template-columns:1fr;gap:18px}.green-character-heading{min-height:0;padding:0;background:transparent}.green-character-heading h3{font-size:22px;margin:8px 0}.green-character-heading p{font-size:11px}}
 
-/* 首页项目简介：项目一在桌面端尽量保持单行 */
-@media(min-width:951px){.project-card:first-child .project-meta{position:relative}.project-card:first-child .project-meta>div{min-width:0;width:100%}.project-card:first-child .project-meta p{white-space:nowrap;max-width:none;font-size:9px;letter-spacing:-.055em}.project-card:first-child .project-arrow{display:none}}
