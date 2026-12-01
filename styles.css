@@ -991,3 +991,89 @@
  .green-brand-crop figcaption{display:block}
  .green-brand-crop figcaption span{display:block;margin-top:5px}
 }
+
+
+/* Green Loop brand identity redraw: crisp vector-led specification */
+.green-brand-redesign .case-section-head>p{max-width:420px}
+.green-brand-redesign .green-brand-tabs{gap:9px;margin:0 0 18px}
+.green-brand-redesign .green-brand-tabs button{min-width:112px;padding:10px 18px;border-radius:8px}
+.green-brand-redraw-panels{min-width:0}
+.green-brand-redraw-panel[hidden]{display:none!important}
+.green-brand-redraw-panel{padding:clamp(18px,3vw,30px);background:#F3F0E7;border:1px solid #e4e1d7;border-radius:18px}
+.green-brand-subhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.green-brand-subhead>span{font-size:10px;letter-spacing:.14em;color:#899B83;font-weight:700}
+.green-brand-subhead>b{font-size:13px;color:#293B30}
+.green-logo-board{padding:clamp(20px,4vw,42px);background:#D6DDCC;border-radius:15px}
+.green-logo-main{display:flex;align-items:center;justify-content:center;gap:clamp(18px,4vw,48px);min-height:230px}
+.green-logo-symbol{width:clamp(112px,18vw,176px);flex:0 0 auto}
+.green-logo-symbol svg{display:block;width:100%;height:auto}
+.green-logo-wordmark{display:flex;flex-direction:column;gap:8px;color:#293B30}
+.green-logo-wordmark strong{font-family:"Noto Sans SC",sans-serif;font-size:clamp(25px,4vw,40px);font-weight:800;letter-spacing:.08em}
+.green-logo-wordmark span{font-family:Manrope,sans-serif;font-size:13px;letter-spacing:.18em;font-weight:700}
+.green-logo-caption{display:flex;justify-content:center;gap:clamp(18px,5vw,60px);padding-top:17px;border-top:1px solid rgba(41,59,48,.25);font-size:11px;color:#596B5C}
+.green-logo-construction{margin-top:24px}
+.green-logo-parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.green-logo-parts article{padding:18px 18px 16px;background:#fff;border:1px solid #e2e5dc;border-radius:12px}
+.green-logo-parts article>span{display:block;margin-bottom:13px;font-size:10px;letter-spacing:.12em;color:#899B83;font-weight:800}
+.green-logo-parts article>b{display:block;font-size:14px;color:#293B30}
+.green-logo-parts article>p{margin:8px 0 0;font-size:12px;line-height:1.7;color:#69776B}
+.green-logo-rule,.green-palette-rule,.green-components-note{margin:16px 0 0;font-size:12px;line-height:1.8;color:#69776B}
+.green-palette-board{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(210px,.8fr);gap:24px;align-items:stretch}
+.green-palette-swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.green-palette-swatch{display:grid;grid-template-columns:42px 1fr;grid-template-rows:auto auto;column-gap:11px;align-content:center;align-items:center;padding:14px 12px;border:1px solid #e1e5dc;border-radius:12px;background:#fff;text-align:left;color:#293B30;cursor:pointer;transition:border-color .18s,transform .18s,background .18s}
+.green-palette-swatch:hover{transform:translateY(-2px);border-color:#899B83}
+.green-palette-swatch.is-selected{border-color:#344C3D;background:#eef1e9;box-shadow:inset 0 0 0 1px #344C3D}
+.green-palette-swatch>i{grid-row:span 2;width:42px;height:42px;border-radius:10px;background:var(--swatch);border:1px solid rgba(41,59,48,.13)}
+.green-palette-swatch>span{font-size:12px;font-weight:700}
+.green-palette-swatch>small{margin-top:4px;font-size:10px;color:#899187;font-family:Manrope,monospace}
+.green-palette-detail{display:flex;flex-direction:column;align-items:flex-start;padding:20px;background:#293B30;border-radius:14px;color:#F3F0E7}
+.green-palette-detail>span{font-size:9px;letter-spacing:.16em;color:#c5d0c1}
+.green-palette-detail-chip{width:100%;height:58px;margin:14px 0;border-radius:9px;border:1px solid rgba(255,255,255,.2)}
+.green-palette-detail>strong{font-size:15px}
+.green-palette-detail>code{margin-top:6px;font-size:12px;color:#D6DDCC}
+.green-palette-ratio{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:20px;font-size:11px;color:#d6ddcc}
+.green-palette-ratio>b{font-family:Manrope,sans-serif;font-size:18px;color:#fff}
+.green-palette-ratio-track{width:100%;height:5px;margin-top:9px;background:#52685a;border-radius:99px;overflow:hidden}
+.green-palette-ratio-track>i{display:block;height:100%;background:#A9622F;border-radius:99px;transition:width .2s}
+.green-components-board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.green-component-sample{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:15px;padding:16px 14px;background:#fff;border:1px solid #e1e5dc;border-radius:12px}
+.green-component-index{font-size:9px;letter-spacing:.1em;color:#899B83;font-weight:800}
+.green-component-sample>b{font-size:12px;color:#536354}
+.green-demo-button{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:13px 12px;background:#344C3D;color:#fff;border-radius:999px;font-size:11px;font-weight:700}
+.green-demo-button>span{font-size:15px}
+.green-demo-card{width:100%;min-height:73px;padding:13px;background:#F3F0E7;border:1px solid #D6DDCC;border-radius:10px;display:flex;flex-direction:column;gap:8px}
+.green-demo-card i{display:block;width:76%;height:7px;background:#899B83;border-radius:99px;opacity:.45}
+.green-demo-card i:nth-child(2){width:54%;opacity:.3}
+.green-demo-card i:nth-child(3){width:34%;opacity:.22}
+.green-demo-status{padding:9px 13px;border-radius:7px;background:#D6DDCC;color:#344C3D;font-size:11px;font-weight:700}
+.green-demo-input{display:flex;flex-direction:column;gap:5px;width:100%;font-size:9px;color:#899187}
+.green-demo-input input{width:100%;min-width:0;padding:11px 10px;border:1px solid #cbd3c8;border-radius:8px;background:#fff;color:#293B30;font:600 11px Manrope,sans-serif;outline:none}
+.green-demo-input input:focus{border-color:#344C3D;box-shadow:0 0 0 3px rgba(52,76,61,.12)}
+.green-components-rule{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:16px;padding:14px 16px;background:#293B30;border-radius:10px;color:#F3F0E7}
+.green-components-rule strong{margin-right:auto;font-size:12px}
+.green-components-rule span{padding:6px 9px;border:1px solid rgba(243,240,231,.22);border-radius:6px;font-size:10px;color:#D6DDCC}
+@media(max-width:760px){
+ .green-logo-parts{grid-template-columns:1fr}
+ .green-palette-board{grid-template-columns:1fr}
+ .green-palette-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .green-components-board{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+ .green-brand-redesign .green-brand-tabs button{flex:1;min-width:0;padding:9px 10px;font-size:11px}
+ .green-brand-redraw-panel{padding:14px}
+ .green-logo-board{padding:17px}
+ .green-logo-main{min-height:175px;gap:14px}
+ .green-logo-symbol{width:100px}
+ .green-logo-wordmark strong{font-size:22px}
+ .green-logo-wordmark span{font-size:10px}
+ .green-logo-caption{gap:12px;font-size:9px}
+ .green-palette-swatches{gap:8px}
+ .green-palette-swatch{grid-template-columns:32px 1fr;padding:10px 8px;column-gap:8px}
+ .green-palette-swatch>i{width:32px;height:32px}
+ .green-palette-swatch>span{font-size:10px}
+ .green-palette-swatch>small{font-size:9px}
+ .green-components-board{gap:8px}
+ .green-component-sample{padding:12px 9px}
+ .green-components-rule{gap:6px}
+ .green-components-rule strong{flex-basis:100%}
+}
