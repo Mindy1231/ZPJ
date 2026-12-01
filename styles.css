@@ -1133,3 +1133,12 @@
 .contribution-editorial .contribution-grid p{font-size:11px;line-height:1.85}
 @media(max-width:760px){.background-metrics{border-left:0;border-top:1px solid #dfe6df;padding:0}.background-metric{border-bottom:0;border-right:1px solid #e1e7e0}.background-metric:last-child{border-right:0}.contribution-editorial .contribution-grid{grid-template-columns:1fr 1fr;gap:0 18px}}
 @media(max-width:420px){.background-metric{padding:11px 8px}.contribution-editorial .contribution-grid{grid-template-columns:1fr}}
+
+
+/* Green Loop character section: balance the desktop introduction and display */
+.green-character{grid-template-columns:minmax(0,.82fr) minmax(0,1.35fr);gap:30px}
+.green-character-heading{min-height:270px;padding:28px 30px;background:#fffaf1;border-radius:16px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.green-character-heading h3{font-size:34px;letter-spacing:.02em;margin:14px 0 12px}
+.green-character-heading p{max-width:250px;margin:0;color:#697366;font-size:13px;line-height:1.9}
+.green-character-static-label{margin-top:24px;padding-top:13px;border-top:1px solid #e5e2d8;width:100%;font-size:11px;letter-spacing:.08em;color:#899187}
+@media(max-width:760px){.green-character{grid-template-columns:1fr;gap:18px}.green-character-heading{min-height:0;padding:0;background:transparent}.green-character-heading h3{font-size:22px;margin:8px 0}.green-character-static-label{margin-top:10px;padding-top:9px}}
