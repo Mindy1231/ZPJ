@@ -109,9 +109,9 @@ document.querySelectorAll('[data-green-character-tab]').forEach(tab=>{
   const image=document.querySelector('[data-green-character-image]');
   const caption=document.querySelector('[data-green-character-caption]');
   const sources={
-    front:['assets/green-loop-approved-assets/green-loop-character-front.webp','标准正面造型，用于品牌展示与主要引导场景。','小环角色正面造型'],
-    side:['assets/green-loop-approved-assets/green-loop-character-side.webp','侧面造型，用于角色动态与场景延展。','小环角色侧面造型'],
-    expressions:['assets/green-loop-approved-assets/green-loop-character-expressions.webp','五种表情覆盖提示、疑问、反馈与鼓励等场景。','小环角色五种表情规范']
+    front:['assets/green-loop-web-optimized-assets/green-loop-character-front.webp','标准正面造型，用于品牌展示与主要引导场景。','小环角色正面造型'],
+    side:['assets/green-loop-web-optimized-assets/green-loop-character-side.webp','侧面造型，用于角色动态与场景延展。','小环角色侧面造型'],
+    expressions:['assets/green-loop-web-optimized-assets/green-loop-character-expressions.webp','五种表情覆盖提示、疑问、反馈与鼓励等场景。','小环角色五种表情规范']
   };
   const item=sources[key];if(image&&item){image.src=item[0];image.alt=item[2];}if(caption&&item)caption.textContent=item[1];
   });
