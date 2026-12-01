@@ -1139,6 +1139,5 @@
 .green-character{grid-template-columns:minmax(0,.82fr) minmax(0,1.35fr);gap:30px}
 .green-character-heading{min-height:270px;padding:28px 30px;background:#fffaf1;border-radius:16px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .green-character-heading h3{font-size:34px;letter-spacing:.02em;margin:14px 0 12px}
-.green-character-heading p{max-width:250px;margin:0;color:#697366;font-size:13px;line-height:1.9}
-.green-character-static-label{margin-top:24px;padding-top:13px;border-top:1px solid #e5e2d8;width:100%;font-size:11px;letter-spacing:.08em;color:#899187}
-@media(max-width:760px){.green-character{grid-template-columns:1fr;gap:18px}.green-character-heading{min-height:0;padding:0;background:transparent}.green-character-heading h3{font-size:22px;margin:8px 0}.green-character-static-label{margin-top:10px;padding-top:9px}}
+.green-character-heading p{max-width:none;margin:0;color:#697366;font-size:12px;line-height:1.9;white-space:nowrap}
+@media(max-width:760px){.green-character{grid-template-columns:1fr;gap:18px}.green-character-heading{min-height:0;padding:0;background:transparent}.green-character-heading h3{font-size:22px;margin:8px 0}.green-character-heading p{font-size:11px}}
