@@ -23,57 +23,64 @@
   </div>
 </section>
 <section class="case-section flood-modules-section">
-  <div class="case-section-head"><div><div class="eyebrow">03 / PRODUCT STRUCTURE</div><h2>五个功能模块</h2></div><p>我围绕撤离过程中的关键任务组织功能，让风险判断、路线选择与求助支持形成完整体验。</p></div>
-  <div class="flood-module-grid">
-    <article class="flood-module-item">
-      <div class="flood-module-visual flood-visual-home" aria-hidden="true">
-        <div class="flood-mini-top"><i></i><span>当前位置 · 城区</span><b>⋯</b></div>
-        <div class="flood-mini-alert"><small>当前风险等级</small><strong>注意风险</strong><span>建议尽快查看安全路线</span></div>
-        <div class="flood-mini-stats"><span><b>2.4 km</b><small>最近避难点</small></span><span><b>中风险</b><small>周边状态</small></span></div>
-        <div class="flood-mini-action">查看撤离建议　→</div>
-      </div>
-      <div class="flood-module-copy"><span>01 / HOME</span><h3>应急首页</h3><p>集中呈现当前位置、风险状态与主要行动入口，帮助用户快速了解当前情况。</p></div>
-    </article>
-    <article class="flood-module-item">
-      <div class="flood-module-visual flood-visual-alert" aria-hidden="true">
-        <div class="flood-alert-heading"><i></i><span>风险预警</span><small>信息更新 · 14:30</small></div>
-        <div class="flood-alert-level"><b>!</b><div><strong>局部积水预警</strong><small>请留意周边道路变化</small></div></div>
-        <div class="flood-alert-line"><span>风险等级</span><b>中等</b></div>
-        <div class="flood-alert-line"><span>信息来源</span><b>区域预警</b></div>
-      </div>
-      <div class="flood-module-copy"><span>02 / ALERT</span><h3>风险预警</h3><p>通过风险等级、预警内容与信息更新时间，帮助用户识别环境变化。</p></div>
-    </article>
-    <article class="flood-module-item">
-      <div class="flood-module-visual flood-visual-route" aria-hidden="true">
-        <div class="flood-map-label">安全路线示意</div>
-        <svg viewBox="0 0 320 150" role="img" aria-label="路线地图示意">
-          <path d="M-10 35 L85 35 L130 70 L210 70 L245 18 L330 18 M-5 118 L75 118 L110 92 L185 92 L225 130 L330 130 M50 -10 L50 160 M155 -10 L155 160 M270 -10 L270 160" fill="none" stroke="#d2d9d0" stroke-width="9" stroke-linecap="round"/>
-          <path d="M-5 118 L75 118 L110 92 L185 92 L225 130 L290 130" fill="none" stroke="#628b73" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M150 20 L180 20" stroke="#c17b55" stroke-width="8" stroke-linecap="round"/>
-          <circle cx="75" cy="118" r="8" fill="#293b30" stroke="#fff" stroke-width="3"/>
-          <circle cx="290" cy="130" r="10" fill="#628b73" stroke="#fff" stroke-width="3"/>
-          <circle cx="150" cy="20" r="6" fill="#c17b55"/>
-        </svg>
-        <div class="flood-map-legend"><span><i></i>推荐路线</span><span><i></i>风险路段</span></div>
-      </div>
-      <div class="flood-module-copy"><span>03 / ROUTE</span><h3>安全路线地图</h3><p>结合路线对比、积水提示与道路状态，辅助用户判断更合适的撤离方向。</p></div>
-    </article>
-    <article class="flood-module-item">
-      <div class="flood-module-visual flood-visual-ar" aria-hidden="true">
-        <div class="flood-phone-scene"><div class="flood-scene-sky"></div><div class="flood-scene-road"></div><div class="flood-scene-arrow">↗</div><div class="flood-scene-distance">前方 120 m</div><div class="flood-scene-target">安全点</div></div>
-        <div class="flood-ar-caption">LIVE VIEW <span>方向叠加</span></div>
-      </div>
-      <div class="flood-module-copy"><span>04 / AR</span><h3>AR 实景导航</h3><p>将方向与距离提示叠加在手机实景画面中，帮助用户理解下一步行进方向。</p></div>
-    </article>
-    <article class="flood-module-item">
-      <div class="flood-module-visual flood-visual-sos" aria-hidden="true">
-        <div class="flood-sos-title">紧急求助 <small>需要帮助时</small></div>
-        <div class="flood-sos-contact"><i>☎</i><span><b>紧急联系人</b><small>快速联系已设置联系人</small></span><strong>›</strong></div>
-        <div class="flood-sos-contact"><i>⌖</i><span><b>分享当前位置</b><small>发送当前位置信息</small></span><strong>›</strong></div>
-        <div class="flood-sos-foot">求助信息 · 位置 · 联系方式</div>
-      </div>
-      <div class="flood-module-copy"><span>05 / SOS</span><h3>紧急求助</h3><p>整合紧急联系人与位置分享入口，为撤离过程中的求助需求提供支持。</p></div>
-    </article>
+  <div class="case-section-head"><div><div class="eyebrow">03 / PRODUCT STRUCTURE</div><h2>五个功能模块</h2></div><p>我围绕撤离过程中的关键任务组织功能。选择模块，可查看对应的界面示意与设计重点。</p></div>
+  <div class="flood-module-switcher" data-flood-modules>
+    <div class="flood-module-tabs" role="tablist" aria-label="五个功能模块">
+      <button type="button" class="flood-module-tab is-active" role="tab" id="flood-tab-home" aria-selected="true" aria-controls="flood-panel-home" data-flood-module-tab="home">01 应急首页</button>
+      <button type="button" class="flood-module-tab" role="tab" id="flood-tab-alert" aria-selected="false" aria-controls="flood-panel-alert" data-flood-module-tab="alert">02 风险预警</button>
+      <button type="button" class="flood-module-tab" role="tab" id="flood-tab-route" aria-selected="false" aria-controls="flood-panel-route" data-flood-module-tab="route">03 安全路线</button>
+      <button type="button" class="flood-module-tab" role="tab" id="flood-tab-ar" aria-selected="false" aria-controls="flood-panel-ar" data-flood-module-tab="ar">04 AR 导航</button>
+      <button type="button" class="flood-module-tab" role="tab" id="flood-tab-sos" aria-selected="false" aria-controls="flood-panel-sos" data-flood-module-tab="sos">05 紧急求助</button>
+    </div>
+    <div class="flood-module-panels">
+      <article class="flood-module-panel" id="flood-panel-home" role="tabpanel" aria-labelledby="flood-tab-home" data-flood-module-panel="home">
+        <div class="flood-module-visual flood-visual-home" aria-hidden="true">
+          <div class="flood-mini-top"><i></i><span>当前位置 · 城区</span><b>⋯</b></div>
+          <div class="flood-mini-alert"><small>当前风险等级</small><strong>注意风险</strong><span>建议尽快查看安全路线</span></div>
+          <div class="flood-mini-stats"><span><b>2.4 km</b><small>最近避难点</small></span><span><b>中风险</b><small>周边状态</small></span></div>
+          <div class="flood-mini-action">查看撤离建议　→</div>
+        </div>
+        <div class="flood-module-copy"><span>01 / HOME</span><h3>应急首页</h3><p>集中呈现当前位置、风险状态与主要行动入口，帮助用户快速了解当前情况。</p><ul><li>查看当前位置与周边风险</li><li>快速进入路线规划与预警信息</li></ul></div>
+      </article>
+      <article class="flood-module-panel" id="flood-panel-alert" role="tabpanel" aria-labelledby="flood-tab-alert" data-flood-module-panel="alert" hidden>
+        <div class="flood-module-visual flood-visual-alert" aria-hidden="true">
+          <div class="flood-alert-heading"><i></i><span>风险预警</span><small>信息更新 · 14:30</small></div>
+          <div class="flood-alert-level"><b>!</b><div><strong>局部积水预警</strong><small>请留意周边道路变化</small></div></div>
+          <div class="flood-alert-line"><span>风险等级</span><b>中等</b></div>
+          <div class="flood-alert-line"><span>信息来源</span><b>区域预警</b></div>
+        </div>
+        <div class="flood-module-copy"><span>02 / ALERT</span><h3>风险预警</h3><p>通过风险等级、预警内容与信息更新时间，帮助用户识别环境变化。</p><ul><li>突出显示风险等级与预警重点</li><li>呈现区域提示及信息更新时间</li></ul></div>
+      </article>
+      <article class="flood-module-panel" id="flood-panel-route" role="tabpanel" aria-labelledby="flood-tab-route" data-flood-module-panel="route" hidden>
+        <div class="flood-module-visual flood-visual-route" aria-hidden="true">
+          <div class="flood-map-label">安全路线示意</div>
+          <svg viewBox="0 0 320 150" role="img" aria-label="路线地图示意">
+            <path d="M-10 35 L85 35 L130 70 L210 70 L245 18 L330 18 M-5 118 L75 118 L110 92 L185 92 L225 130 L330 130 M50 -10 L50 160 M155 -10 L155 160 M270 -10 L270 160" fill="none" stroke="#d2d9d0" stroke-width="9" stroke-linecap="round"/>
+            <path d="M-5 118 L75 118 L110 92 L185 92 L225 130 L290 130" fill="none" stroke="#628b73" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M150 20 L180 20" stroke="#c17b55" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="75" cy="118" r="8" fill="#293b30" stroke="#fff" stroke-width="3"/><circle cx="290" cy="130" r="10" fill="#628b73" stroke="#fff" stroke-width="3"/><circle cx="150" cy="20" r="6" fill="#c17b55"/>
+          </svg>
+          <div class="flood-map-legend"><span><i></i>推荐路线</span><span><i></i>风险路段</span></div>
+        </div>
+        <div class="flood-module-copy"><span>03 / ROUTE</span><h3>安全路线地图</h3><p>结合路线对比、积水提示与道路状态，辅助用户判断更合适的撤离方向。</p><ul><li>标注建议路线与目的地</li><li>提示需留意的风险路段</li></ul></div>
+      </article>
+      <article class="flood-module-panel" id="flood-panel-ar" role="tabpanel" aria-labelledby="flood-tab-ar" data-flood-module-panel="ar" hidden>
+        <div class="flood-module-visual flood-visual-ar" aria-hidden="true">
+          <div class="flood-phone-scene"><div class="flood-scene-sky"></div><div class="flood-scene-road"></div><div class="flood-scene-arrow">↗</div><div class="flood-scene-distance">前方 120 m</div><div class="flood-scene-target">安全点</div></div>
+          <div class="flood-ar-caption">LIVE VIEW <span>方向叠加</span></div>
+        </div>
+        <div class="flood-module-copy"><span>04 / AR</span><h3>AR 实景导航</h3><p>将方向与距离提示叠加在手机实景画面中，帮助用户理解下一步行进方向。</p><ul><li>在实景画面中呈现方向提示</li><li>结合距离信息辅助行进判断</li></ul></div>
+      </article>
+      <article class="flood-module-panel" id="flood-panel-sos" role="tabpanel" aria-labelledby="flood-tab-sos" data-flood-module-panel="sos" hidden>
+        <div class="flood-module-visual flood-visual-sos" aria-hidden="true">
+          <div class="flood-sos-title">紧急求助 <small>需要帮助时</small></div>
+          <div class="flood-sos-contact"><i>☎</i><span><b>紧急联系人</b><small>快速联系已设置联系人</small></span><strong>›</strong></div>
+          <div class="flood-sos-contact"><i>⌖</i><span><b>分享当前位置</b><small>发送当前位置信息</small></span><strong>›</strong></div>
+          <div class="flood-sos-foot">求助信息 · 位置 · 联系方式</div>
+        </div>
+        <div class="flood-module-copy"><span>05 / SOS</span><h3>紧急求助</h3><p>整合紧急联系人与位置分享入口，为撤离过程中的求助需求提供支持。</p><ul><li>提供紧急联系人快捷入口</li><li>支持整理并分享当前位置信息</li></ul></div>
+      </article>
+    </div>
   </div>
 </section>
 <section class="case-section flood-ar-section">
