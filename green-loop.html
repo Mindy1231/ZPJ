@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>塑料回收与智能种植产品设计｜张萌作品集</title>
 <meta name="description" content="绿意循环：围绕塑料回收、价值兑换与家庭智能种植的品牌与数字产品设计。">
-<link rel="stylesheet" href="styles.css?v=20261201-brand-interactive">
+<link rel="stylesheet" href="styles.css?v=20261201-brand-redraw-v1">
 </head>
 <body>
 <header class="case-header">
@@ -51,26 +51,107 @@
     </div>
   </section>
 
-  <section class="case-section">
-    <div class="case-section-head"><div><div class="eyebrow">01 / BRAND IDENTITY</div><h2>品牌视觉识别</h2></div><p>通过标志、色彩与组件建立统一的品牌视觉语言。</p></div>
+  <section class="case-section green-brand-redesign">
+    <div class="case-section-head">
+      <div><div class="eyebrow">01 / BRAND IDENTITY</div><h2>品牌视觉识别</h2></div>
+      <p>我以统一的标志、色彩与组件规则，建立绿意循环的视觉系统。</p>
+    </div>
+
     <div class="green-brand-tabs" role="tablist" aria-label="品牌视觉规范">
-      <button type="button" class="is-active" data-green-brand-tab="logo" role="tab" aria-selected="true">标志规范</button>
+      <button type="button" class="is-active" data-green-brand-tab="logo" role="tab" aria-selected="true">标志系统</button>
       <button type="button" data-green-brand-tab="palette" role="tab" aria-selected="false">品牌色彩</button>
       <button type="button" data-green-brand-tab="components" role="tab" aria-selected="false">界面组件</button>
     </div>
-    <div class="green-brand-system">
-      <figure class="green-brand-crop green-brand-logo-crop is-active" data-green-brand-panel="logo">
-        <div class="green-brand-crop-image" role="img" aria-label="绿意循环图形标志与中英文标准字"></div>
-        <figcaption><strong>LOGO SYSTEM</strong><span>图形标志 · 中英文标准字</span></figcaption>
-      </figure>
-      <figure class="green-brand-crop green-brand-palette-crop" data-green-brand-panel="palette" hidden>
-        <div class="green-brand-crop-image" role="img" aria-label="绿意循环六色品牌色彩规范"></div>
-        <figcaption><strong>BRAND PALETTE</strong><span>六色规范 · 色彩搭配</span></figcaption>
-      </figure>
-      <figure class="green-brand-crop green-brand-components-crop" data-green-brand-panel="components" hidden>
-        <div class="green-brand-crop-image" role="img" aria-label="绿意循环界面组件规范，包括按钮、卡片、标签和输入框"></div>
-        <figcaption><strong>UI COMPONENTS</strong><span>按钮 · 卡片 · 状态标签 · 输入框</span></figcaption>
-      </figure>
+
+    <div class="green-brand-redraw-panels">
+      <section class="green-brand-redraw-panel is-active" data-green-brand-panel="logo" role="tabpanel">
+        <div class="green-logo-board">
+          <div class="green-logo-main">
+            <div class="green-logo-symbol" aria-label="绿意循环图形标志">
+              <svg viewBox="0 0 180 180" role="img" aria-label="由叶片、种子与循环形态构成的图形标志">
+                <path d="M133 35C158 58 160 99 139 128C118 157 76 164 45 144C30 134 20 118 17 101" fill="none" stroke="#293B30" stroke-width="9" stroke-linecap="round"/>
+                <path d="M17 101L14 127L38 117" fill="none" stroke="#293B30" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M88 12C58 34 52 62 88 86C124 62 118 34 88 12Z" fill="#344C3D"/>
+                <path d="M88 70C61 87 61 119 88 143C115 119 115 87 88 70Z" fill="#899B83"/>
+                <path d="M88 83C77 96 77 114 88 126C99 114 99 96 88 83Z" fill="#F3F0E7"/>
+                <path d="M47 139C58 151 74 157 89 157" fill="none" stroke="#293B30" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="green-logo-wordmark">
+              <strong>绿意循环</strong>
+              <span>GREEN LOOP</span>
+            </div>
+          </div>
+          <div class="green-logo-caption">
+            <span>图形标志</span>
+            <span>中文标准字</span>
+            <span>英文标准字</span>
+          </div>
+        </div>
+        <div class="green-logo-construction">
+          <div class="green-brand-subhead"><span>LOGO CONSTRUCTION</span><b>标志构成</b></div>
+          <div class="green-logo-parts">
+            <article><span>01</span><b>叶片轮廓</b><p>我将叶片曲线作为标志与图形的共同母题。</p></article>
+            <article><span>02</span><b>种子身体</b><p>我用圆润的种子形态，建立角色的主体轮廓。</p></article>
+            <article><span>03</span><b>循环徽记</b><p>我以环形与箭头表达循环再生的方向。</p></article>
+          </div>
+          <p class="green-logo-rule">组合规范：图形标志与中英文标准字左对齐，间距为 0.5 倍标志高。</p>
+        </div>
+      </section>
+
+      <section class="green-brand-redraw-panel" data-green-brand-panel="palette" role="tabpanel" hidden>
+        <div class="green-brand-subhead"><span>BRAND PALETTE</span><b>六色规范</b></div>
+        <div class="green-palette-board">
+          <div class="green-palette-swatches" role="group" aria-label="选择品牌色">
+            <button type="button" class="green-palette-swatch is-selected" data-brand-swatch data-name="暖米白 · 底色" data-hex="#F3F0E7" data-ratio="56%" aria-pressed="true"><i style="--swatch:#F3F0E7"></i><span>暖米白</span><small>#F3F0E7</small></button>
+            <button type="button" class="green-palette-swatch" data-brand-swatch data-name="深墨绿 · 主色" data-hex="#293B30" data-ratio="22%" aria-pressed="false"><i style="--swatch:#293B30"></i><span>深墨绿</span><small>#293B30</small></button>
+            <button type="button" class="green-palette-swatch" data-brand-swatch data-name="森林深绿" data-hex="#344C3D" data-ratio="12%" aria-pressed="false"><i style="--swatch:#344C3D"></i><span>森林深绿</span><small>#344C3D</small></button>
+            <button type="button" class="green-palette-swatch" data-brand-swatch data-name="灰调浅绿" data-hex="#D6DDCC" data-ratio="6%" aria-pressed="false"><i style="--swatch:#D6DDCC"></i><span>灰调浅绿</span><small>#D6DDCC</small></button>
+            <button type="button" class="green-palette-swatch" data-brand-swatch data-name="鼠尾草绿" data-hex="#899B83" data-ratio="3%" aria-pressed="false"><i style="--swatch:#899B83"></i><span>鼠尾草绿</span><small>#899B83</small></button>
+            <button type="button" class="green-palette-swatch" data-brand-swatch data-name="回馈陶土" data-hex="#A9622F" data-ratio="1%" aria-pressed="false"><i style="--swatch:#A9622F"></i><span>回馈陶土</span><small>#A9622F</small></button>
+          </div>
+          <div class="green-palette-detail" aria-live="polite">
+            <span>SELECTED COLOR</span>
+            <div class="green-palette-detail-chip" data-brand-color-preview style="background:#F3F0E7"></div>
+            <strong data-brand-color-name>暖米白 · 底色</strong>
+            <code data-brand-color-hex>#F3F0E7</code>
+            <div class="green-palette-ratio"><span>建议使用比例</span><b data-brand-color-ratio>56%</b></div>
+            <div class="green-palette-ratio-track"><i data-brand-color-bar style="width:56%"></i></div>
+          </div>
+        </div>
+        <p class="green-palette-rule">我以暖米白和深墨绿作为主色基础，回馈陶土仅用于金币、进度与完成状态，建议面积控制在 1%。</p>
+      </section>
+
+      <section class="green-brand-redraw-panel" data-green-brand-panel="components" role="tabpanel" hidden>
+        <div class="green-brand-subhead"><span>COMPONENTS · 12 GRID / 8PX BASELINE</span><b>界面组件</b></div>
+        <div class="green-components-board">
+          <article class="green-component-sample">
+            <span class="green-component-index">01 / BUTTON</span>
+            <div class="green-demo-button">提交回收 <span>→</span></div>
+            <b>按钮 · 主操作</b>
+          </article>
+          <article class="green-component-sample">
+            <span class="green-component-index">02 / CARD</span>
+            <div class="green-demo-card"><i></i><i></i><i></i></div>
+            <b>卡片 · 内容容器</b>
+          </article>
+          <article class="green-component-sample">
+            <span class="green-component-index">03 / STATUS</span>
+            <div class="green-demo-status">待回收</div>
+            <b>标签 · 状态反馈</b>
+          </article>
+          <article class="green-component-sample">
+            <span class="green-component-index">04 / INPUT</span>
+            <label class="green-demo-input"><span>重量</span><input type="text" value="2.4 kg" aria-label="组件输入框示例"></label>
+            <b>输入 · 信息填写</b>
+          </article>
+        </div>
+        <div class="green-components-rule">
+          <strong>统一组件规则</strong>
+          <span>12 栅格</span><span>8px 基线</span><span>8 个核心界面复用</span>
+        </div>
+        <p class="green-components-note">我用同一套文字层级和组件规则保持界面一致：浅底文字使用深墨绿透明度 78% / 62%，深底文字使用暖米白透明度 62% / 46%。</p>
+      </section>
     </div>
   </section>
 
@@ -194,6 +275,6 @@
   <nav class="case-nav"><a href="project-01.html">← 上一个项目<strong>飞书排班管理功能体验优化设计</strong></a><a href="floodguard.html">下一个项目 →<strong>AR 洪水应急导航设计</strong></a></nav>
 </main>
 <footer class="case-footer"><span>© 2026 MENG ZHANG</span><span>PROJECT 02 / GREEN LOOP</span></footer>
-<script src="script.js?v=20261201-brand-tabs"></script>
+<script src="script.js?v=20261201-brand-redraw-v1"></script>
 </body>
 </html>
