@@ -1451,3 +1451,25 @@
  .flood-module-panel .flood-module-visual{min-height:205px;padding:17px}
  .flood-module-panel .flood-module-copy h3{font-size:19px}
 }
+
+
+/* Project 03 / Context section: focused hierarchy, dark color reserved for the core challenge */
+.flood-context-section .case-section-head>p{display:none}
+.flood-context-section .flood-context-layout{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(22px,4vw,54px);align-items:stretch}
+.flood-context-section .flood-core-problem{display:flex;flex-direction:column;justify-content:center;min-height:250px;padding:clamp(24px,3.5vw,42px);border-radius:14px;background:#293B30}
+.flood-context-section .flood-core-problem>span{color:#AFC0A8;font-size:9px;letter-spacing:.16em}
+.flood-context-section .flood-core-problem h3{margin:20px 0 0;font-size:clamp(25px,3.2vw,38px);line-height:1.4;letter-spacing:-.025em}
+.flood-context-section .flood-goal-list{align-content:center;gap:0;padding:6px 0}
+.flood-context-section .flood-goal-heading{padding:0 0 12px;font:700 9px Manrope,sans-serif;letter-spacing:.16em;color:#899B83}
+.flood-context-section .flood-goal-list article{align-items:center;gap:20px;padding:17px 0;border:0;border-top:1px solid #e2e5dc;border-radius:0;background:transparent}
+.flood-context-section .flood-goal-list article:last-child{border-bottom:1px solid #e2e5dc}
+.flood-context-section .flood-goal-list article>b{flex:0 0 24px;font-size:11px;color:#899B83}
+.flood-context-section .flood-goal-list h3{margin:0 0 4px;font-size:16px;font-weight:650;color:#293B30}
+.flood-context-section .flood-goal-list p{font-size:11px;line-height:1.6;color:#778074}
+@media(max-width:760px){
+ .flood-context-section .flood-context-layout{grid-template-columns:1fr;gap:18px}
+ .flood-context-section .flood-core-problem{min-height:190px;padding:24px}
+ .flood-context-section .flood-core-problem h3{margin-top:15px;font-size:27px}
+ .flood-context-section .flood-goal-list{padding:0 4px}
+ .flood-context-section .flood-goal-list article{padding:14px 0}
+}
