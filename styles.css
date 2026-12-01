@@ -963,3 +963,9 @@
 .green-brand-note h3{margin:6px 0;font-size:20px;color:#293b30}
 .green-brand-note p{margin:6px 0;color:#718078;font-size:12px;line-height:1.8}
 @media(max-width:760px){.green-brand-system{grid-template-columns:1fr}.green-brand-support{grid-template-rows:auto auto}.green-brand-logo-crop .green-brand-crop-image{aspect-ratio:1.873}.green-brand-note{display:block}}
+
+
+/* Green Loop: match the logo panel to the mascot's warm ivory face tone; keep transparent character artwork clean */
+.green-brand-logo-crop{background:#F6EEDF;border-color:#ebe3d3}
+.green-brand-logo-crop .green-brand-crop-image{background-color:#F6EEDF;mix-blend-mode:multiply}
+.green-character-stage{background:transparent}
