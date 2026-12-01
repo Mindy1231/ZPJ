@@ -98,6 +98,7 @@ function bindGreenTabs(tabSelector,panelSelector,onActivate){
     });
   });
 }
+bindGreenTabs('[data-green-brand-tab]','[data-green-brand-panel]');
 bindGreenTabs('[data-green-module-tab]','[data-green-module-panel]');
 bindGreenTabs('[data-green-recycle-tab]','[data-green-recycle-panel]');
 document.querySelectorAll('[data-green-character-tab]').forEach(tab=>{
