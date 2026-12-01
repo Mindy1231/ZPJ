@@ -119,3 +119,25 @@ document.querySelectorAll('[data-green-character-tab]').forEach(tab=>{
   const item=sources[key];if(image&&item){image.src=item[0];image.alt=item[2];}if(caption&&item)caption.textContent=item[1];
   });
 });
+
+
+/* Green Loop brand palette: select a swatch to inspect its specification */
+document.querySelectorAll('[data-brand-swatch]').forEach(swatch=>{
+  swatch.addEventListener('click',()=>{
+    document.querySelectorAll('[data-brand-swatch]').forEach(item=>{
+      const active=item===swatch;
+      item.classList.toggle('is-selected',active);
+      item.setAttribute('aria-pressed',String(active));
+    });
+    const name=document.querySelector('[data-brand-color-name]');
+    const hex=document.querySelector('[data-brand-color-hex]');
+    const ratio=document.querySelector('[data-brand-color-ratio]');
+    const preview=document.querySelector('[data-brand-color-preview]');
+    const bar=document.querySelector('[data-brand-color-bar]');
+    if(name)name.textContent=swatch.dataset.name;
+    if(hex)hex.textContent=swatch.dataset.hex;
+    if(ratio)ratio.textContent=swatch.dataset.ratio;
+    if(preview)preview.style.background=swatch.dataset.hex;
+    if(bar)bar.style.width=swatch.dataset.ratio;
+  });
+});
