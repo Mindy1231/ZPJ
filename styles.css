@@ -1232,3 +1232,12 @@
  .green-road-car{width:66px;top:-4px}
  .green-post-steps{margin-top:0}
 }
+
+
+/* Make the pickup connectors more visible and align shared-flow arrows with step titles */
+.green-pickup-steps>span{font-size:22px;font-weight:800;line-height:20px;color:#344C3D;transform:translateY(-1px)}
+.green-order-flow>i{font-size:22px;font-weight:800;color:#A8B99F;transform:translateY(-7px)}
+@media(max-width:480px){
+ .green-pickup-steps>span{font-size:18px;font-weight:800}
+ .green-order-flow>i{font-size:20px;transform:translateY(-6px)}
+}
