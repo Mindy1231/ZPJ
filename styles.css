@@ -970,3 +970,28 @@
 .green-brand-logo-crop .green-brand-crop-image{background-color:#F6EEDF;mix-blend-mode:multiply}
 .green-character-stage{background:transparent}
 
+
+
+/* Green Loop brand identity: focused interactive specification */
+.green-brand-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.green-brand-tabs button{appearance:none;border:1px solid #d9dfd3;background:transparent;color:#526354;border-radius:999px;padding:9px 18px;font:inherit;font-size:12px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.green-brand-tabs button:hover{border-color:#82927c}
+.green-brand-tabs button.is-active{background:#293b30;border-color:#293b30;color:#fff}
+.green-brand-system{display:block}
+.green-brand-crop[hidden]{display:none!important}
+.green-brand-crop{padding:clamp(12px,2vw,20px);border-radius:18px;min-height:0}
+.green-brand-crop-image{width:100%;background-size:contain;background-position:center;background-repeat:no-repeat}
+.green-brand-logo-crop .green-brand-crop-image{aspect-ratio:2.15;background-size:contain;background-position:center}
+.green-brand-palette-crop .green-brand-crop-image{aspect-ratio:2.15;background-size:contain;background-position:center}
+.green-brand-components-crop .green-brand-crop-image{aspect-ratio:2.15;background-size:contain;background-position:center}
+.green-brand-crop figcaption{padding:12px 4px 2px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.green-brand-crop figcaption strong{font-size:10px;letter-spacing:.14em;color:#526354}
+.green-brand-crop figcaption span{font-size:12px;color:#788277;letter-spacing:0}
+@media(max-width:760px){
+ .green-brand-tabs{gap:6px}
+ .green-brand-tabs button{padding:8px 13px}
+ .green-brand-crop{padding:10px;border-radius:14px}
+ .green-brand-logo-crop .green-brand-crop-image,.green-brand-palette-crop .green-brand-crop-image,.green-brand-components-crop .green-brand-crop-image{aspect-ratio:1.45}
+ .green-brand-crop figcaption{display:block}
+ .green-brand-crop figcaption span{display:block;margin-top:5px}
+}
