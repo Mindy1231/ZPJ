@@ -107,6 +107,8 @@ document.querySelectorAll('[data-green-character-tab]').forEach(tab=>{
     const active=item===tab;item.classList.toggle('is-active',active);item.setAttribute('aria-selected',String(active));
   });
   const image=document.querySelector('[data-green-character-image]');
+  const stage=document.querySelector('.green-character-stage');
+  if(stage)stage.classList.toggle('is-expressions',key==='expressions');
   const caption=document.querySelector('[data-green-character-caption]');
   const sources={
     front:['assets/green-loop-web-optimized-assets/green-loop-character-front.webp','标准正面造型，用于品牌展示与主要引导场景。','小环角色正面造型'],
