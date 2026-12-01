@@ -1116,3 +1116,20 @@
  .section-head>p{white-space:nowrap;font-size:11px;letter-spacing:-.02em}
  .case-section-head p{white-space:nowrap;font-size:10px;letter-spacing:-.025em}
 }
+
+
+/* Project 01: distinguish static information from interactive controls */
+.background-metrics{gap:0;padding:8px 0;background:transparent;border:0;border-left:1px solid #dfe6df}
+.background-metric{position:relative;padding:14px 16px;background:transparent;border:0;border-bottom:1px solid #e1e7e0;border-radius:0}
+.background-metric:last-child{border-bottom:0}
+.background-metric strong{font-size:27px;color:#587764}
+.background-metric span{font-size:10px}
+.contribution-block.contribution-editorial{margin-top:0;padding:0;border:0;background:transparent}
+.contribution-editorial .contribution-heading{display:none}
+.contribution-editorial .contribution-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:1px solid #dfe6df}
+.contribution-editorial .contribution-grid>div{min-height:0;padding:19px 0 17px;background:transparent;border:0;border-bottom:1px solid #e5eae4;border-radius:0;box-shadow:none;transition:none}
+.contribution-editorial .contribution-grid>div:before{margin-bottom:8px}
+.contribution-editorial .contribution-grid b{font-size:13px}
+.contribution-editorial .contribution-grid p{font-size:11px;line-height:1.85}
+@media(max-width:760px){.background-metrics{border-left:0;border-top:1px solid #dfe6df;padding:0}.background-metric{border-bottom:0;border-right:1px solid #e1e7e0}.background-metric:last-child{border-right:0}.contribution-editorial .contribution-grid{grid-template-columns:1fr 1fr;gap:0 18px}}
+@media(max-width:420px){.background-metric{padding:11px 8px}.contribution-editorial .contribution-grid{grid-template-columns:1fr}}
